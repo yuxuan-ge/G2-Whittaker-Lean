@@ -1,0 +1,5 @@
+name = "G2Whittaker"
+version = "1.0.0"
+defaultTargets = ["G2"]
+[[lean_lib]]
+name = "G2"
