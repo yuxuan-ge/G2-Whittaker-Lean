@@ -1,0 +1,1181 @@
+LEAN_NUM_THREADS=2
+
+$ lean --version
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+exit 0
+
+$ lake --version
+Lake version 5.0.0-src+797c613 (Lean version 4.24.0)
+exit 0
+
+$ python3 --version
+Python 3.12.16
+exit 0
+
+$ lake clean
+exit 0
+
+$ lake build G2.Frame G2.Quad
+✔ [2/6] Built G2.Oct (36s)
+✔ [3/6] Built G2.Density (39s)
+✔ [4/6] Built G2.Quad (26s)
+✔ [5/6] Built G2.Deriv (46s)
+✔ [6/6] Built G2.Frame (3.2s)
+Build completed successfully (6 jobs).
+exit 0
+
+$ lake build G2.Graph G2.Orbit G2.Slice G2.Quaternion G2.ExteriorDet
+✔ [2/7] Built G2.Matrix (5.5s)
+✔ [3/7] Built G2.ExteriorDet (5.2s)
+✔ [4/7] Built G2.Quaternion (14s)
+✔ [5/7] Built G2.Slice (7.7s)
+✔ [6/7] Built G2.Orbit (12s)
+✔ [7/7] Built G2.Graph (17s)
+Build completed successfully (7 jobs).
+exit 0
+
+$ lake build G2.Roots
+✔ [2/2] Built G2.Roots (60s)
+Build completed successfully (2 jobs).
+exit 0
+
+$ lake build G2.Bridge G2.Scalar G2.BlockPf G2.Compatibility
+✔ [4/8] Built G2.Scalar (1.8s)
+✔ [7/12] Built G2.Bridge (2.3s)
+✔ [11/12] Built G2.BlockPf (2.9s)
+✔ [12/12] Built G2.Compatibility (4.5s)
+Build completed successfully (12 jobs).
+exit 0
+
+$ lake build G2.Spin
+✔ [2/2] Built G2.Spin (226s)
+Build completed successfully (2 jobs).
+exit 0
+
+$ lake build G2.Orientation
+✔ [4/4] Built G2.Orientation (11s)
+Build completed successfully (4 jobs).
+exit 0
+
+$ lake build G2.RootClosure G2.AlbertLevi
+✔ [12/16] Built G2.AlbertLevi (8.7s)
+✔ [13/16] Built G2.Cocycle (10s)
+✔ [14/16] Built G2.Pinning (9.0s)
+✔ [15/16] Built G2.PinLaws (4.8s)
+✔ [16/16] Built G2.RootClosure (43s)
+Build completed successfully (16 jobs).
+exit 0
+
+$ lake build G2.Dictionary
+✔ [6/6] Built G2.Dictionary (45s)
+Build completed successfully (6 jobs).
+exit 0
+
+$ lake build G2.Albert G2.AlbertOrth
+✔ [12/13] Built G2.Albert (57s)
+✔ [13/13] Built G2.AlbertOrth (100s)
+Build completed successfully (13 jobs).
+exit 0
+
+$ lake build G2.Orthogonal
+✔ [8/8] Built G2.Orthogonal (68s)
+Build completed successfully (8 jobs).
+exit 0
+
+$ lake build G2.Exchange G2.Frequency
+✔ [7/9] Built G2.PureSwitch (29s)
+✔ [8/9] Built G2.Exchange (35s)
+✔ [9/9] Built G2.Frequency (29s)
+Build completed successfully (9 jobs).
+exit 0
+
+$ lake build G2.PureResult G2.Pencil
+✔ [7/16] Built G2.PureEntry (16s)
+✔ [9/16] Built G2.PureRank (2.5s)
+✔ [11/16] Built G2.PureLine (6.5s)
+✔ [13/19] Built G2.PureConstruction (3.7s)
+✔ [16/19] Built G2.PureCubic (29s)
+✔ [17/19] Built G2.PureNil (2.2s)
+✔ [18/19] Built G2.PureResult (6.5s)
+✔ [19/19] Built G2.Pencil (10s)
+Build completed successfully (19 jobs).
+exit 0
+
+$ lake build G2.Shared G2.Relative
+✔ [29/30] Built G2.Shared (17s)
+✔ [30/30] Built G2.Relative (43s)
+Build completed successfully (30 jobs).
+exit 0
+
+$ lake build G2.Complete
+✔ [33/33] Built G2.Complete (1.4s)
+Build completed successfully (33 jobs).
+exit 0
+
+$ lake build G2.TransportFrame G2.TransportPf G2.TransportRatio
+✔ [6/11] Built G2.TransportFrame (26s)
+✔ [8/11] Built G2.TransportNil (35s)
+✔ [9/11] Built G2.TransportPf (21s)
+✔ [10/11] Built G2.TransportRadical (33s)
+✔ [11/11] Built G2.TransportRatio (978ms)
+Build completed successfully (11 jobs).
+exit 0
+
+$ lake build G2.RegularChains G2.RegularCentralizer
+✔ [6/7] Built G2.RegularCentralizer (28s)
+✔ [7/7] Built G2.RegularChains (31s)
+Build completed successfully (7 jobs).
+exit 0
+
+$ lake build G2.RootGroup G2.RootGroupData G2.RootGroupAction
+✔ [10/12] Built G2.RootGroup (2.7s)
+✔ [11/12] Built G2.RootGroupAction (1.6s)
+✔ [12/12] Built G2.RootGroupData (7.4s)
+Build completed successfully (12 jobs).
+exit 0
+
+$ lake build G2.RootGroupChecks G2.RootGroupClosure G2.RootGroupSpin
+✔ [12/15] Built G2.RootGroupClosure (2.0s)
+✔ [14/15] Built G2.RootGroupSpin (9.0s)
+✔ [15/15] Built G2.RootGroupChecks (45s)
+Build completed successfully (15 jobs).
+exit 0
+
+$ lake build G2.RootGroupRelations G2.RootGroupCenter
+✔ [14/15] Built G2.RootGroupCenter (46s)
+✔ [15/15] Built G2.RootGroupRelations (80s)
+Build completed successfully (15 jobs).
+exit 0
+
+$ lake build G2.RootDivided G2.OctGroup G2.AlbertShear
+✔ [16/19] Built G2.RootDivided (13s)
+✔ [18/19] Built G2.AlbertShear (8.2s)
+✔ [19/19] Built G2.OctGroup (30s)
+Build completed successfully (19 jobs).
+exit 0
+
+$ lake build G2.AlbertPackets G2.SpinPacketGroup
+✔ [31/32] Built G2.SpinPacketGroup (24s)
+⚠ [32/32] Built G2.AlbertPackets (29s)
+warning: G2/AlbertPackets.lean:88:30: This simp argument is unused:
+  Ring.intCast_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵G̵2̵.̵O̵c̵t̵.̵Y̵,̵G̵2̵.̵O̵c̵t̵.̵D̵,̵G̵2̵.̵O̵c̵t̵.̵D̵'̵,̵G̵2̵.̵O̵c̵t̵.̵E̵,̵G̵2̵.̵O̵c̵t̵.̵s̵C̵o̵m̵p̵,̵G̵2̵.̵O̵c̵t̵.̵t̵C̵o̵m̵p̵,̵
+  ̵ ̵ ̵ ̵ ̵G̵2̵.̵O̵c̵t̵.̵d̵i̵v̵T̵w̵o̵,̵G̵2̵.̵O̵c̵t̵.̵s̵w̵a̵p̵S̵T̵,̵G̵2̵.̵O̵c̵t̵.̵s̵c̵,̵G̵2̵.̵O̵c̵t̵.̵n̵e̵g̵,̵G̵2̵.̵O̵c̵t̵.̵z̵O̵,̵G̵2̵.̵O̵c̵t̵.̵S̵₁̵,̵G̵2̵.̵O̵c̵t̵.̵T̵₂̵,̵G̵2̵.̵O̵c̵t̵.̵T̵₃̵,̵
+  ̵ ̵ ̵ ̵ ̵c̵a̵s̵t̵O̵c̵t̵,̵G̵2̵.̵O̵c̵t̵.̵O̵.̵m̵k̵.̵i̵n̵j̵E̵q̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵m̵u̵l̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵n̵e̵g̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵a̵d̵d̵]̵[̲G̲2̲.̲O̲c̲t̲.̲Y̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲D̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲D̲'̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲E̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲C̲o̲m̲p̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲t̲C̲o̲m̲p̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲d̲i̲v̲T̲w̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲w̲a̲p̲S̲T̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲c̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲n̲e̲g̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲z̲O̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲S̲₁̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲T̲₂̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲T̲₃̲,̲ ̲c̲a̲s̲t̲O̲c̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲G̲2̲.̲O̲c̲t̲.̲O̲.̲m̲k̲.̲i̲n̲j̲E̲q̲,̲ ̲R̲i̲n̲g̲.̲i̲n̲t̲C̲a̲s̲t̲_̲n̲e̲g̲,̲ ̲R̲i̲n̲g̲.̲i̲n̲t̲C̲a̲s̲t̲_̲a̲d̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: G2/AlbertPackets.lean:88:64: This simp argument is unused:
+  Ring.intCast_add
+
+Hint: Omit it from the simp argument list.
+  simp [̵G̵2̵.̵O̵c̵t̵.̵Y̵,̵G̵2̵.̵O̵c̵t̵.̵D̵,̵G̵2̵.̵O̵c̵t̵.̵D̵'̵,̵G̵2̵.̵O̵c̵t̵.̵E̵,̵G̵2̵.̵O̵c̵t̵.̵s̵C̵o̵m̵p̵,̵G̵2̵.̵O̵c̵t̵.̵t̵C̵o̵m̵p̵,̵
+  ̵ ̵ ̵ ̵ ̵G̵2̵.̵O̵c̵t̵.̵d̵i̵v̵T̵w̵o̵,̵G̵2̵.̵O̵c̵t̵.̵s̵w̵a̵p̵S̵T̵,̵G̵2̵.̵O̵c̵t̵.̵s̵c̵,̵G̵2̵.̵O̵c̵t̵.̵n̵e̵g̵,̵G̵2̵.̵O̵c̵t̵.̵z̵O̵,̵G̵2̵.̵O̵c̵t̵.̵S̵₁̵,̵G̵2̵.̵O̵c̵t̵.̵T̵₂̵,̵G̵2̵.̵O̵c̵t̵.̵T̵₃̵,̵
+  ̵ ̵ ̵ ̵ ̵c̵a̵s̵t̵O̵c̵t̵,̵G̵2̵.̵O̵c̵t̵.̵O̵.̵m̵k̵.̵i̵n̵j̵E̵q̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵m̵u̵l̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵n̵e̵g̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵a̵d̵d̵]̵[̲G̲2̲.̲O̲c̲t̲.̲Y̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲D̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲D̲'̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲E̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲C̲o̲m̲p̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲t̲C̲o̲m̲p̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲d̲i̲v̲T̲w̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲w̲a̲p̲S̲T̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲c̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲n̲e̲g̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲z̲O̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲S̲₁̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲T̲₂̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲T̲₃̲,̲ ̲c̲a̲s̲t̲O̲c̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲G̲2̲.̲O̲c̲t̲.̲O̲.̲m̲k̲.̲i̲n̲j̲E̲q̲,̲ ̲R̲i̲n̲g̲.̲i̲n̲t̲C̲a̲s̲t̲_̲m̲u̲l̲,̲ ̲R̲i̲n̲g̲.̲i̲n̲t̲C̲a̲s̲t̲_̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (32 jobs).
+exit 0
+
+$ lake build G2.AlbertPacketsFull G2.ModelAction
+⚠ [31/35] Replayed G2.AlbertPackets
+warning: G2/AlbertPackets.lean:88:30: This simp argument is unused:
+  Ring.intCast_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵G̵2̵.̵O̵c̵t̵.̵Y̵,̵G̵2̵.̵O̵c̵t̵.̵D̵,̵G̵2̵.̵O̵c̵t̵.̵D̵'̵,̵G̵2̵.̵O̵c̵t̵.̵E̵,̵G̵2̵.̵O̵c̵t̵.̵s̵C̵o̵m̵p̵,̵G̵2̵.̵O̵c̵t̵.̵t̵C̵o̵m̵p̵,̵
+  ̵ ̵ ̵ ̵ ̵G̵2̵.̵O̵c̵t̵.̵d̵i̵v̵T̵w̵o̵,̵G̵2̵.̵O̵c̵t̵.̵s̵w̵a̵p̵S̵T̵,̵G̵2̵.̵O̵c̵t̵.̵s̵c̵,̵G̵2̵.̵O̵c̵t̵.̵n̵e̵g̵,̵G̵2̵.̵O̵c̵t̵.̵z̵O̵,̵G̵2̵.̵O̵c̵t̵.̵S̵₁̵,̵G̵2̵.̵O̵c̵t̵.̵T̵₂̵,̵G̵2̵.̵O̵c̵t̵.̵T̵₃̵,̵
+  ̵ ̵ ̵ ̵ ̵c̵a̵s̵t̵O̵c̵t̵,̵G̵2̵.̵O̵c̵t̵.̵O̵.̵m̵k̵.̵i̵n̵j̵E̵q̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵m̵u̵l̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵n̵e̵g̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵a̵d̵d̵]̵[̲G̲2̲.̲O̲c̲t̲.̲Y̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲D̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲D̲'̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲E̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲C̲o̲m̲p̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲t̲C̲o̲m̲p̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲d̲i̲v̲T̲w̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲w̲a̲p̲S̲T̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲c̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲n̲e̲g̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲z̲O̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲S̲₁̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲T̲₂̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲T̲₃̲,̲ ̲c̲a̲s̲t̲O̲c̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲G̲2̲.̲O̲c̲t̲.̲O̲.̲m̲k̲.̲i̲n̲j̲E̲q̲,̲ ̲R̲i̲n̲g̲.̲i̲n̲t̲C̲a̲s̲t̲_̲n̲e̲g̲,̲ ̲R̲i̲n̲g̲.̲i̲n̲t̲C̲a̲s̲t̲_̲a̲d̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: G2/AlbertPackets.lean:88:64: This simp argument is unused:
+  Ring.intCast_add
+
+Hint: Omit it from the simp argument list.
+  simp [̵G̵2̵.̵O̵c̵t̵.̵Y̵,̵G̵2̵.̵O̵c̵t̵.̵D̵,̵G̵2̵.̵O̵c̵t̵.̵D̵'̵,̵G̵2̵.̵O̵c̵t̵.̵E̵,̵G̵2̵.̵O̵c̵t̵.̵s̵C̵o̵m̵p̵,̵G̵2̵.̵O̵c̵t̵.̵t̵C̵o̵m̵p̵,̵
+  ̵ ̵ ̵ ̵ ̵G̵2̵.̵O̵c̵t̵.̵d̵i̵v̵T̵w̵o̵,̵G̵2̵.̵O̵c̵t̵.̵s̵w̵a̵p̵S̵T̵,̵G̵2̵.̵O̵c̵t̵.̵s̵c̵,̵G̵2̵.̵O̵c̵t̵.̵n̵e̵g̵,̵G̵2̵.̵O̵c̵t̵.̵z̵O̵,̵G̵2̵.̵O̵c̵t̵.̵S̵₁̵,̵G̵2̵.̵O̵c̵t̵.̵T̵₂̵,̵G̵2̵.̵O̵c̵t̵.̵T̵₃̵,̵
+  ̵ ̵ ̵ ̵ ̵c̵a̵s̵t̵O̵c̵t̵,̵G̵2̵.̵O̵c̵t̵.̵O̵.̵m̵k̵.̵i̵n̵j̵E̵q̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵m̵u̵l̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵n̵e̵g̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵a̵d̵d̵]̵[̲G̲2̲.̲O̲c̲t̲.̲Y̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲D̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲D̲'̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲E̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲C̲o̲m̲p̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲t̲C̲o̲m̲p̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲d̲i̲v̲T̲w̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲w̲a̲p̲S̲T̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲c̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲n̲e̲g̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲z̲O̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲S̲₁̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲T̲₂̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲T̲₃̲,̲ ̲c̲a̲s̲t̲O̲c̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲G̲2̲.̲O̲c̲t̲.̲O̲.̲m̲k̲.̲i̲n̲j̲E̲q̲,̲ ̲R̲i̲n̲g̲.̲i̲n̲t̲C̲a̲s̲t̲_̲m̲u̲l̲,̲ ̲R̲i̲n̲g̲.̲i̲n̲t̲C̲a̲s̲t̲_̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [34/35] Built G2.AlbertPacketsFull (1.2s)
+✔ [35/35] Built G2.ModelAction (7.8s)
+Build completed successfully (35 jobs).
+exit 0
+
+$ lake build G2.FiniteRootAction G2.RootMixed G2.CommonRootAngles
+✔ [18/20] Built G2.FiniteRootAction (3.4s)
+✔ [19/20] Built G2.RootMixed (3.5s)
+✔ [20/20] Built G2.CommonRootAngles (2.0s)
+Build completed successfully (20 jobs).
+exit 0
+
+$ lake build G2.RootNonnegative G2.ExchangeComposite G2.WeylConjugation
+⚠ [20/22] Built G2.ExchangeComposite (5.2s)
+warning: G2/ExchangeComposite.lean:90:0: automatically included section variable(s) unused in theorem `G2.Pin.RootGroup.rowMembership`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: G2/ExchangeComposite.lean:94:0: automatically included section variable(s) unused in theorem `G2.Pin.RootGroup.rowDistinct`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [21/22] Built G2.RootNonnegative (7.2s)
+⚠ [22/22] Built G2.WeylConjugation (2.2s)
+warning: G2/WeylConjugation.lean:66:31: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [̵w̵A̵,̵f̵i̵r̵s̵t̵W̵,̵s̵e̵c̵o̵n̵d̵W̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵,̵L̵i̵s̵t̵.̵c̵o̵n̵s̵_̵a̵p̵p̵e̵n̵d̵,̵L̵i̵s̵t̵.̵n̵i̵l̵_̵a̵p̵p̵e̵n̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵w̵e̵y̵l̵P̵a̵r̵a̵m̵s̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵n̵i̵l̵,̵L̵i̵s̵t̵.̵f̵o̵l̵d̵l̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵f̵o̵l̵d̵l̵_̵n̵i̵l̵,̵f̵o̵l̵d̵R̵a̵w̵,̵p̵a̵r̵a̵m̵C̵o̵n̵s̵t̵]̵[̲w̲A̲,̲ ̲f̲i̲r̲s̲t̲W̲,̲ ̲s̲e̲c̲o̲n̲d̲W̲,̲ ̲L̲i̲s̲t̲.̲c̲o̲n̲s̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲L̲i̲s̲t̲.̲n̲i̲l̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲w̲e̲y̲l̲P̲a̲r̲a̲m̲s̲,̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲c̲o̲n̲s̲,̲
+  ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲n̲i̲l̲,̲ ̲L̲i̲s̲t̲.̲f̲o̲l̲d̲l̲_̲c̲o̲n̲s̲,̲ ̲L̲i̲s̲t̲.̲f̲o̲l̲d̲l̲_̲n̲i̲l̲,̲ ̲f̲o̲l̲d̲R̲a̲w̲,̲ ̲p̲a̲r̲a̲m̲C̲o̲n̲s̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (22 jobs).
+exit 0
+
+$ lake build G2.AbelianWord G2.CommonGroup G2.HeisenbergProduct
+⚠ [19/25] Replayed G2.ExchangeComposite
+warning: G2/ExchangeComposite.lean:90:0: automatically included section variable(s) unused in theorem `G2.Pin.RootGroup.rowMembership`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: G2/ExchangeComposite.lean:94:0: automatically included section variable(s) unused in theorem `G2.Pin.RootGroup.rowDistinct`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [23/25] Built G2.AbelianWord (1.5s)
+⚠ [24/25] Built G2.CommonGroup (1.6s)
+warning: G2/CommonGroup.lean:75:0: automatically included section variable(s) unused in theorem `G2.Pin.RootGroup.iWordMem`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [25/25] Built G2.HeisenbergProduct (1.5s)
+Build completed successfully (25 jobs).
+exit 0
+
+$ lake build G2.GraphCoordinates G2.AlbertCoordinates G2.ChartNormalization
+⚠ [18/43] Replayed G2.WeylConjugation
+warning: G2/WeylConjugation.lean:66:31: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [̵w̵A̵,̵f̵i̵r̵s̵t̵W̵,̵s̵e̵c̵o̵n̵d̵W̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵,̵L̵i̵s̵t̵.̵c̵o̵n̵s̵_̵a̵p̵p̵e̵n̵d̵,̵L̵i̵s̵t̵.̵n̵i̵l̵_̵a̵p̵p̵e̵n̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵w̵e̵y̵l̵P̵a̵r̵a̵m̵s̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵n̵i̵l̵,̵L̵i̵s̵t̵.̵f̵o̵l̵d̵l̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵f̵o̵l̵d̵l̵_̵n̵i̵l̵,̵f̵o̵l̵d̵R̵a̵w̵,̵p̵a̵r̵a̵m̵C̵o̵n̵s̵t̵]̵[̲w̲A̲,̲ ̲f̲i̲r̲s̲t̲W̲,̲ ̲s̲e̲c̲o̲n̲d̲W̲,̲ ̲L̲i̲s̲t̲.̲c̲o̲n̲s̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲L̲i̲s̲t̲.̲n̲i̲l̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲w̲e̲y̲l̲P̲a̲r̲a̲m̲s̲,̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲c̲o̲n̲s̲,̲
+  ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲n̲i̲l̲,̲ ̲L̲i̲s̲t̲.̲f̲o̲l̲d̲l̲_̲c̲o̲n̲s̲,̲ ̲L̲i̲s̲t̲.̲f̲o̲l̲d̲l̲_̲n̲i̲l̲,̲ ̲f̲o̲l̲d̲R̲a̲w̲,̲ ̲p̲a̲r̲a̲m̲C̲o̲n̲s̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [33/43] Replayed G2.AlbertPackets
+warning: G2/AlbertPackets.lean:88:30: This simp argument is unused:
+  Ring.intCast_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵G̵2̵.̵O̵c̵t̵.̵Y̵,̵G̵2̵.̵O̵c̵t̵.̵D̵,̵G̵2̵.̵O̵c̵t̵.̵D̵'̵,̵G̵2̵.̵O̵c̵t̵.̵E̵,̵G̵2̵.̵O̵c̵t̵.̵s̵C̵o̵m̵p̵,̵G̵2̵.̵O̵c̵t̵.̵t̵C̵o̵m̵p̵,̵
+  ̵ ̵ ̵ ̵ ̵G̵2̵.̵O̵c̵t̵.̵d̵i̵v̵T̵w̵o̵,̵G̵2̵.̵O̵c̵t̵.̵s̵w̵a̵p̵S̵T̵,̵G̵2̵.̵O̵c̵t̵.̵s̵c̵,̵G̵2̵.̵O̵c̵t̵.̵n̵e̵g̵,̵G̵2̵.̵O̵c̵t̵.̵z̵O̵,̵G̵2̵.̵O̵c̵t̵.̵S̵₁̵,̵G̵2̵.̵O̵c̵t̵.̵T̵₂̵,̵G̵2̵.̵O̵c̵t̵.̵T̵₃̵,̵
+  ̵ ̵ ̵ ̵ ̵c̵a̵s̵t̵O̵c̵t̵,̵G̵2̵.̵O̵c̵t̵.̵O̵.̵m̵k̵.̵i̵n̵j̵E̵q̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵m̵u̵l̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵n̵e̵g̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵a̵d̵d̵]̵[̲G̲2̲.̲O̲c̲t̲.̲Y̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲D̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲D̲'̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲E̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲C̲o̲m̲p̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲t̲C̲o̲m̲p̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲d̲i̲v̲T̲w̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲w̲a̲p̲S̲T̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲c̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲n̲e̲g̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲z̲O̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲S̲₁̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲T̲₂̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲T̲₃̲,̲ ̲c̲a̲s̲t̲O̲c̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲G̲2̲.̲O̲c̲t̲.̲O̲.̲m̲k̲.̲i̲n̲j̲E̲q̲,̲ ̲R̲i̲n̲g̲.̲i̲n̲t̲C̲a̲s̲t̲_̲n̲e̲g̲,̲ ̲R̲i̲n̲g̲.̲i̲n̲t̲C̲a̲s̲t̲_̲a̲d̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: G2/AlbertPackets.lean:88:64: This simp argument is unused:
+  Ring.intCast_add
+
+Hint: Omit it from the simp argument list.
+  simp [̵G̵2̵.̵O̵c̵t̵.̵Y̵,̵G̵2̵.̵O̵c̵t̵.̵D̵,̵G̵2̵.̵O̵c̵t̵.̵D̵'̵,̵G̵2̵.̵O̵c̵t̵.̵E̵,̵G̵2̵.̵O̵c̵t̵.̵s̵C̵o̵m̵p̵,̵G̵2̵.̵O̵c̵t̵.̵t̵C̵o̵m̵p̵,̵
+  ̵ ̵ ̵ ̵ ̵G̵2̵.̵O̵c̵t̵.̵d̵i̵v̵T̵w̵o̵,̵G̵2̵.̵O̵c̵t̵.̵s̵w̵a̵p̵S̵T̵,̵G̵2̵.̵O̵c̵t̵.̵s̵c̵,̵G̵2̵.̵O̵c̵t̵.̵n̵e̵g̵,̵G̵2̵.̵O̵c̵t̵.̵z̵O̵,̵G̵2̵.̵O̵c̵t̵.̵S̵₁̵,̵G̵2̵.̵O̵c̵t̵.̵T̵₂̵,̵G̵2̵.̵O̵c̵t̵.̵T̵₃̵,̵
+  ̵ ̵ ̵ ̵ ̵c̵a̵s̵t̵O̵c̵t̵,̵G̵2̵.̵O̵c̵t̵.̵O̵.̵m̵k̵.̵i̵n̵j̵E̵q̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵m̵u̵l̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵n̵e̵g̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵a̵d̵d̵]̵[̲G̲2̲.̲O̲c̲t̲.̲Y̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲D̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲D̲'̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲E̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲C̲o̲m̲p̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲t̲C̲o̲m̲p̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲d̲i̲v̲T̲w̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲w̲a̲p̲S̲T̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲c̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲n̲e̲g̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲z̲O̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲S̲₁̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲T̲₂̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲T̲₃̲,̲ ̲c̲a̲s̲t̲O̲c̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲G̲2̲.̲O̲c̲t̲.̲O̲.̲m̲k̲.̲i̲n̲j̲E̲q̲,̲ ̲R̲i̲n̲g̲.̲i̲n̲t̲C̲a̲s̲t̲_̲m̲u̲l̲,̲ ̲R̲i̲n̲g̲.̲i̲n̲t̲C̲a̲s̲t̲_̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [35/43] Replayed G2.ExchangeComposite
+warning: G2/ExchangeComposite.lean:90:0: automatically included section variable(s) unused in theorem `G2.Pin.RootGroup.rowMembership`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: G2/ExchangeComposite.lean:94:0: automatically included section variable(s) unused in theorem `G2.Pin.RootGroup.rowDistinct`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [40/43] Replayed G2.CommonGroup
+warning: G2/CommonGroup.lean:75:0: automatically included section variable(s) unused in theorem `G2.Pin.RootGroup.iWordMem`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [42/46] Built G2.AlbertCoordinates (20s)
+⚠ [45/46] Built G2.ChartNormalization (12s)
+warning: G2/ChartNormalization.lean:136:3: This simp argument is unused:
+  AddCommMonoid.zero_add
+
+Hint: Omit it from the simp argument list.
+  simp [̵m̵u̵l̵,̵z̵O̵,̵S̵e̵m̵i̵r̵i̵n̵g̵.̵m̵u̵l̵_̵z̵e̵r̵o̵,̵S̵e̵m̵i̵r̵i̵n̵g̵.̵z̵e̵r̵o̵_̵m̵u̵l̵,̵S̵e̵m̵i̵r̵i̵n̵g̵.̵a̵d̵d̵_̵z̵e̵r̵o̵,̵A̵d̵d̵C̵o̵m̵m̵G̵r̵o̵u̵p̵.̵s̵u̵b̵_̵e̵q̵_̵a̵d̵d̵_̵n̵e̵g̵,̵
+  ̵ ̵ ̵ ̵A̵d̵d̵C̵o̵m̵m̵M̵o̵n̵o̵i̵d̵.̵z̵e̵r̵o̵_̵a̵d̵d̵,̵A̵d̵d̵C̵o̵m̵m̵G̵r̵o̵u̵p̵.̵n̵e̵g̵_̵z̵e̵r̵o̵]̵[̲m̲u̲l̲,̲ ̲z̲O̲,̲ ̲S̲e̲m̲i̲r̲i̲n̲g̲.̲m̲u̲l̲_̲z̲e̲r̲o̲,̲ ̲S̲e̲m̲i̲r̲i̲n̲g̲.̲z̲e̲r̲o̲_̲m̲u̲l̲,̲ ̲S̲e̲m̲i̲r̲i̲n̲g̲.̲a̲d̲d̲_̲z̲e̲r̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲A̲d̲d̲C̲o̲m̲m̲G̲r̲o̲u̲p̲.̲s̲u̲b̲_̲e̲q̲_̲a̲d̲d̲_̲n̲e̲g̲,̲ ̲A̲d̲d̲C̲o̲m̲m̲G̲r̲o̲u̲p̲.̲n̲e̲g̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [46/46] Built G2.GraphCoordinates (45s)
+Build completed successfully (46 jobs).
+exit 0
+
+$ lake build G2.ScalingNormalization G2.GraphBridge
+⚠ [7/31] Replayed G2.ChartNormalization
+warning: G2/ChartNormalization.lean:136:3: This simp argument is unused:
+  AddCommMonoid.zero_add
+
+Hint: Omit it from the simp argument list.
+  simp [̵m̵u̵l̵,̵z̵O̵,̵S̵e̵m̵i̵r̵i̵n̵g̵.̵m̵u̵l̵_̵z̵e̵r̵o̵,̵S̵e̵m̵i̵r̵i̵n̵g̵.̵z̵e̵r̵o̵_̵m̵u̵l̵,̵S̵e̵m̵i̵r̵i̵n̵g̵.̵a̵d̵d̵_̵z̵e̵r̵o̵,̵A̵d̵d̵C̵o̵m̵m̵G̵r̵o̵u̵p̵.̵s̵u̵b̵_̵e̵q̵_̵a̵d̵d̵_̵n̵e̵g̵,̵
+  ̵ ̵ ̵ ̵A̵d̵d̵C̵o̵m̵m̵M̵o̵n̵o̵i̵d̵.̵z̵e̵r̵o̵_̵a̵d̵d̵,̵A̵d̵d̵C̵o̵m̵m̵G̵r̵o̵u̵p̵.̵n̵e̵g̵_̵z̵e̵r̵o̵]̵[̲m̲u̲l̲,̲ ̲z̲O̲,̲ ̲S̲e̲m̲i̲r̲i̲n̲g̲.̲m̲u̲l̲_̲z̲e̲r̲o̲,̲ ̲S̲e̲m̲i̲r̲i̲n̲g̲.̲z̲e̲r̲o̲_̲m̲u̲l̲,̲ ̲S̲e̲m̲i̲r̲i̲n̲g̲.̲a̲d̲d̲_̲z̲e̲r̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲A̲d̲d̲C̲o̲m̲m̲G̲r̲o̲u̲p̲.̲s̲u̲b̲_̲e̲q̲_̲a̲d̲d̲_̲n̲e̲g̲,̲ ̲A̲d̲d̲C̲o̲m̲m̲G̲r̲o̲u̲p̲.̲n̲e̲g̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [24/31] Replayed G2.WeylConjugation
+warning: G2/WeylConjugation.lean:66:31: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [̵w̵A̵,̵f̵i̵r̵s̵t̵W̵,̵s̵e̵c̵o̵n̵d̵W̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵,̵L̵i̵s̵t̵.̵c̵o̵n̵s̵_̵a̵p̵p̵e̵n̵d̵,̵L̵i̵s̵t̵.̵n̵i̵l̵_̵a̵p̵p̵e̵n̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵w̵e̵y̵l̵P̵a̵r̵a̵m̵s̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵n̵i̵l̵,̵L̵i̵s̵t̵.̵f̵o̵l̵d̵l̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵f̵o̵l̵d̵l̵_̵n̵i̵l̵,̵f̵o̵l̵d̵R̵a̵w̵,̵p̵a̵r̵a̵m̵C̵o̵n̵s̵t̵]̵[̲w̲A̲,̲ ̲f̲i̲r̲s̲t̲W̲,̲ ̲s̲e̲c̲o̲n̲d̲W̲,̲ ̲L̲i̲s̲t̲.̲c̲o̲n̲s̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲L̲i̲s̲t̲.̲n̲i̲l̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲w̲e̲y̲l̲P̲a̲r̲a̲m̲s̲,̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲c̲o̲n̲s̲,̲
+  ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲n̲i̲l̲,̲ ̲L̲i̲s̲t̲.̲f̲o̲l̲d̲l̲_̲c̲o̲n̲s̲,̲ ̲L̲i̲s̲t̲.̲f̲o̲l̲d̲l̲_̲n̲i̲l̲,̲ ̲f̲o̲l̲d̲R̲a̲w̲,̲ ̲p̲a̲r̲a̲m̲C̲o̲n̲s̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [30/31] Built G2.ScalingNormalization (3.6s)
+warning: G2/ScalingNormalization.lean:27:21: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp [diagonal,h̵e̵,̵ ̲Semiring.mul_zero, ̲Semiring.zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [31/31] Built G2.GraphBridge (2.8s)
+Build completed successfully (31 jobs).
+exit 0
+
+$ lake build
+⚠ [59/80] Replayed G2.AlbertPackets
+warning: G2/AlbertPackets.lean:88:30: This simp argument is unused:
+  Ring.intCast_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵G̵2̵.̵O̵c̵t̵.̵Y̵,̵G̵2̵.̵O̵c̵t̵.̵D̵,̵G̵2̵.̵O̵c̵t̵.̵D̵'̵,̵G̵2̵.̵O̵c̵t̵.̵E̵,̵G̵2̵.̵O̵c̵t̵.̵s̵C̵o̵m̵p̵,̵G̵2̵.̵O̵c̵t̵.̵t̵C̵o̵m̵p̵,̵
+  ̵ ̵ ̵ ̵ ̵G̵2̵.̵O̵c̵t̵.̵d̵i̵v̵T̵w̵o̵,̵G̵2̵.̵O̵c̵t̵.̵s̵w̵a̵p̵S̵T̵,̵G̵2̵.̵O̵c̵t̵.̵s̵c̵,̵G̵2̵.̵O̵c̵t̵.̵n̵e̵g̵,̵G̵2̵.̵O̵c̵t̵.̵z̵O̵,̵G̵2̵.̵O̵c̵t̵.̵S̵₁̵,̵G̵2̵.̵O̵c̵t̵.̵T̵₂̵,̵G̵2̵.̵O̵c̵t̵.̵T̵₃̵,̵
+  ̵ ̵ ̵ ̵ ̵c̵a̵s̵t̵O̵c̵t̵,̵G̵2̵.̵O̵c̵t̵.̵O̵.̵m̵k̵.̵i̵n̵j̵E̵q̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵m̵u̵l̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵n̵e̵g̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵a̵d̵d̵]̵[̲G̲2̲.̲O̲c̲t̲.̲Y̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲D̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲D̲'̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲E̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲C̲o̲m̲p̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲t̲C̲o̲m̲p̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲d̲i̲v̲T̲w̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲w̲a̲p̲S̲T̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲c̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲n̲e̲g̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲z̲O̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲S̲₁̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲T̲₂̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲T̲₃̲,̲ ̲c̲a̲s̲t̲O̲c̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲G̲2̲.̲O̲c̲t̲.̲O̲.̲m̲k̲.̲i̲n̲j̲E̲q̲,̲ ̲R̲i̲n̲g̲.̲i̲n̲t̲C̲a̲s̲t̲_̲n̲e̲g̲,̲ ̲R̲i̲n̲g̲.̲i̲n̲t̲C̲a̲s̲t̲_̲a̲d̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: G2/AlbertPackets.lean:88:64: This simp argument is unused:
+  Ring.intCast_add
+
+Hint: Omit it from the simp argument list.
+  simp [̵G̵2̵.̵O̵c̵t̵.̵Y̵,̵G̵2̵.̵O̵c̵t̵.̵D̵,̵G̵2̵.̵O̵c̵t̵.̵D̵'̵,̵G̵2̵.̵O̵c̵t̵.̵E̵,̵G̵2̵.̵O̵c̵t̵.̵s̵C̵o̵m̵p̵,̵G̵2̵.̵O̵c̵t̵.̵t̵C̵o̵m̵p̵,̵
+  ̵ ̵ ̵ ̵ ̵G̵2̵.̵O̵c̵t̵.̵d̵i̵v̵T̵w̵o̵,̵G̵2̵.̵O̵c̵t̵.̵s̵w̵a̵p̵S̵T̵,̵G̵2̵.̵O̵c̵t̵.̵s̵c̵,̵G̵2̵.̵O̵c̵t̵.̵n̵e̵g̵,̵G̵2̵.̵O̵c̵t̵.̵z̵O̵,̵G̵2̵.̵O̵c̵t̵.̵S̵₁̵,̵G̵2̵.̵O̵c̵t̵.̵T̵₂̵,̵G̵2̵.̵O̵c̵t̵.̵T̵₃̵,̵
+  ̵ ̵ ̵ ̵ ̵c̵a̵s̵t̵O̵c̵t̵,̵G̵2̵.̵O̵c̵t̵.̵O̵.̵m̵k̵.̵i̵n̵j̵E̵q̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵m̵u̵l̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵n̵e̵g̵,̵R̵i̵n̵g̵.̵i̵n̵t̵C̵a̵s̵t̵_̵a̵d̵d̵]̵[̲G̲2̲.̲O̲c̲t̲.̲Y̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲D̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲D̲'̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲E̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲C̲o̲m̲p̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲t̲C̲o̲m̲p̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲d̲i̲v̲T̲w̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲w̲a̲p̲S̲T̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲s̲c̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲n̲e̲g̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲z̲O̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲S̲₁̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲T̲₂̲,̲ ̲G̲2̲.̲O̲c̲t̲.̲T̲₃̲,̲ ̲c̲a̲s̲t̲O̲c̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲G̲2̲.̲O̲c̲t̲.̲O̲.̲m̲k̲.̲i̲n̲j̲E̲q̲,̲ ̲R̲i̲n̲g̲.̲i̲n̲t̲C̲a̲s̲t̲_̲m̲u̲l̲,̲ ̲R̲i̲n̲g̲.̲i̲n̲t̲C̲a̲s̲t̲_̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [69/80] Replayed G2.ExchangeComposite
+warning: G2/ExchangeComposite.lean:90:0: automatically included section variable(s) unused in theorem `G2.Pin.RootGroup.rowMembership`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: G2/ExchangeComposite.lean:94:0: automatically included section variable(s) unused in theorem `G2.Pin.RootGroup.rowDistinct`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [70/80] Replayed G2.WeylConjugation
+warning: G2/WeylConjugation.lean:66:31: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [̵w̵A̵,̵f̵i̵r̵s̵t̵W̵,̵s̵e̵c̵o̵n̵d̵W̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵,̵L̵i̵s̵t̵.̵c̵o̵n̵s̵_̵a̵p̵p̵e̵n̵d̵,̵L̵i̵s̵t̵.̵n̵i̵l̵_̵a̵p̵p̵e̵n̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵w̵e̵y̵l̵P̵a̵r̵a̵m̵s̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵n̵i̵l̵,̵L̵i̵s̵t̵.̵f̵o̵l̵d̵l̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵f̵o̵l̵d̵l̵_̵n̵i̵l̵,̵f̵o̵l̵d̵R̵a̵w̵,̵p̵a̵r̵a̵m̵C̵o̵n̵s̵t̵]̵[̲w̲A̲,̲ ̲f̲i̲r̲s̲t̲W̲,̲ ̲s̲e̲c̲o̲n̲d̲W̲,̲ ̲L̲i̲s̲t̲.̲c̲o̲n̲s̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲L̲i̲s̲t̲.̲n̲i̲l̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲w̲e̲y̲l̲P̲a̲r̲a̲m̲s̲,̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲c̲o̲n̲s̲,̲
+  ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲n̲i̲l̲,̲ ̲L̲i̲s̲t̲.̲f̲o̲l̲d̲l̲_̲c̲o̲n̲s̲,̲ ̲L̲i̲s̲t̲.̲f̲o̲l̲d̲l̲_̲n̲i̲l̲,̲ ̲f̲o̲l̲d̲R̲a̲w̲,̲ ̲p̲a̲r̲a̲m̲C̲o̲n̲s̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [72/80] Replayed G2.CommonGroup
+warning: G2/CommonGroup.lean:75:0: automatically included section variable(s) unused in theorem `G2.Pin.RootGroup.iWordMem`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [75/80] Replayed G2.ChartNormalization
+warning: G2/ChartNormalization.lean:136:3: This simp argument is unused:
+  AddCommMonoid.zero_add
+
+Hint: Omit it from the simp argument list.
+  simp [̵m̵u̵l̵,̵z̵O̵,̵S̵e̵m̵i̵r̵i̵n̵g̵.̵m̵u̵l̵_̵z̵e̵r̵o̵,̵S̵e̵m̵i̵r̵i̵n̵g̵.̵z̵e̵r̵o̵_̵m̵u̵l̵,̵S̵e̵m̵i̵r̵i̵n̵g̵.̵a̵d̵d̵_̵z̵e̵r̵o̵,̵A̵d̵d̵C̵o̵m̵m̵G̵r̵o̵u̵p̵.̵s̵u̵b̵_̵e̵q̵_̵a̵d̵d̵_̵n̵e̵g̵,̵
+  ̵ ̵ ̵ ̵A̵d̵d̵C̵o̵m̵m̵M̵o̵n̵o̵i̵d̵.̵z̵e̵r̵o̵_̵a̵d̵d̵,̵A̵d̵d̵C̵o̵m̵m̵G̵r̵o̵u̵p̵.̵n̵e̵g̵_̵z̵e̵r̵o̵]̵[̲m̲u̲l̲,̲ ̲z̲O̲,̲ ̲S̲e̲m̲i̲r̲i̲n̲g̲.̲m̲u̲l̲_̲z̲e̲r̲o̲,̲ ̲S̲e̲m̲i̲r̲i̲n̲g̲.̲z̲e̲r̲o̲_̲m̲u̲l̲,̲ ̲S̲e̲m̲i̲r̲i̲n̲g̲.̲a̲d̲d̲_̲z̲e̲r̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲A̲d̲d̲C̲o̲m̲m̲G̲r̲o̲u̲p̲.̲s̲u̲b̲_̲e̲q̲_̲a̲d̲d̲_̲n̲e̲g̲,̲ ̲A̲d̲d̲C̲o̲m̲m̲G̲r̲o̲u̲p̲.̲n̲e̲g̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [76/80] Replayed G2.ScalingNormalization
+warning: G2/ScalingNormalization.lean:27:21: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp [diagonal,h̵e̵,̵ ̲Semiring.mul_zero, ̲Semiring.zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [79/80] Built G2 (900ms)
+Build completed successfully (80 jobs).
+exit 0
+
+$ python3 audit.py --index
+Verified 77 unchanged computation modules and both entry files.
+$ lake env lean Check.lean
+'G2.Pin.RootGroup.foldCommuteWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.abelianMerge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.aRowWords' depends on axioms: [propext]
+'G2.Pin.RootGroup.cRowWords' depends on axioms: [propext]
+'G2.Pin.RootGroup.aRowMem' depends on axioms: [propext, Quot.sound]
+'G2.Pin.RootGroup.cRowMem' depends on axioms: [propext, Quot.sound]
+'G2.Pin.RootGroup.azMem' depends on axioms: [propext, Quot.sound]
+'G2.Pin.RootGroup.czMem' depends on axioms: [propext, Quot.sound]
+'G2.Albert.primitiveDeck' depends on axioms: [propext]
+'G2.Albert.thetaStrings' depends on axioms: [propext]
+'G2.Albert.shortStrings' depends on axioms: [propext]
+'G2.Albert.offBlock' depends on axioms: [propext]
+'G2.Albert.diagonalU3' depends on axioms: [propext]
+'G2.Albert.lowerStrings' depends on axioms: [propext]
+'G2.Albert.positiveActions' depends on axioms: [propext]
+'G2.Albert.negativeActions' depends on axioms: [propext]
+'G2.Albert.centralComparison' depends on axioms: [propext]
+'G2.Albert.rowDilations' depends on axioms: [propext]
+'G2.Albert.generateInside' depends on axioms: [propext]
+'G2.Albert.mixedLinear' depends on axioms: [propext, Quot.sound]
+'G2.Pin.AlbertCoordinates.wordLiteral' depends on axioms: [propext]
+'G2.Pin.AlbertCoordinates.literalDecks' depends on axioms: [propext]
+'G2.Pin.AlbertCoordinates.sourceDeckCorrect' depends on axioms: [propext]
+'G2.Pin.AlbertCoordinates.targetDeckCorrect' depends on axioms: [propext]
+'G2.Pin.AlbertCoordinates.wordSignedPermutation' does not depend on any axioms
+'G2.Pin.AlbertCoordinates.imageDegrees' does not depend on any axioms
+'G2.Pin.AlbertCoordinates.actualPivot' depends on axioms: [propext]
+'G2.Pin.AlbertCoordinates.incidentImage' does not depend on any axioms
+'G2.Pin.AlbertCoordinates.determinant27' does not depend on any axioms
+'G2.Pin.AlbertCoordinates.determinant17' does not depend on any axioms
+'G2.Pin.AlbertCoordinates.traceDeck' depends on axioms: [propext]
+'G2.Pin.AlbertCoordinates.traceSourceCheck' depends on axioms: [propext]
+'G2.Pin.AlbertCoordinates.traceWordCheck' does not depend on any axioms
+'G2.Pin.AlbertCoordinates.traceCoordinateDet' does not depend on any axioms
+'G2.Pin.AlbertCoordinates.encodeValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.AlbertCoordinates.checkedRowValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.AlbertCoordinates.rawWeylValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.AlbertCoordinates.traceWeylValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.AlbertLevi.differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.AlbertLevi.shortDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.AlbertLevi.thetaCentralizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Hyper.pairedUnits' does not depend on any axioms
+'G2.Hyper.oppositeCoroot' does not depend on any axioms
+'G2.Hyper.generators' depends on axioms: [propext]
+'G2.Hyper.antiCommutators' depends on axioms: [propext]
+'G2.Hyper.covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Hyper.bracketDerivation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.AlbertPackets.packetSizes' depends on axioms: [propext]
+'G2.Pin.AlbertPackets.allColumns' depends on axioms: [propext]
+'G2.Pin.AlbertPackets.diagonalColumns' depends on axioms: [propext]
+'G2.Pin.AlbertPackets.packetRoots' depends on axioms: [propext]
+'G2.Pin.AlbertPackets.encodeEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.AlbertPackets.valueAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.AlbertPackets.valueScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.AlbertPackets.castY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.AlbertPackets.wordFold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.AlbertPackets.basisCompatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.AlbertPackets.valueExpand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.AlbertPackets.exponentLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.AlbertPackets.fullEntryCompatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.AlbertPackets.diagEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.AlbertPackets.diagCompatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.AlbertPackets.full27Compatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.Q.blockAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.Q.blockLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.Q.blockRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.Q.shearCornerCompatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.BlockPf.blockPfaffian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.throughQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.testWedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.firstTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.twoTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.inverseTranslation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ChartNormalization.chartMoveY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ChartNormalization.chartMoveZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ChartNormalization.moveYInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ChartNormalization.moveZInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ChartNormalization.frameToPivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ChartNormalization.coordFrom' depends on axioms: [propext, Quot.sound]
+'G2.ChartNormalization.readColumn' depends on axioms: [propext, Quot.sound]
+'G2.ChartNormalization.colZeroA' depends on axioms: [propext, Quot.sound]
+'G2.ChartNormalization.colZeroY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ChartNormalization.colZeroZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ChartNormalization.scZero' depends on axioms: [propext]
+'G2.ChartNormalization.addZero' depends on axioms: [propext]
+'G2.ChartNormalization.cjZero' depends on axioms: [propext]
+'G2.ChartNormalization.mulZero' depends on axioms: [propext]
+'G2.ChartNormalization.Bzero' depends on axioms: [propext]
+'G2.ChartNormalization.noChangeUpperY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ChartNormalization.noChangeUpperZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ChartNormalization.translationDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ChartNormalization.torusWeightAccount' does not depend on any axioms
+'G2.Pin.signSum' depends on axioms: [propext, Quot.sound]
+'G2.Pin.signSq' does not depend on any axioms
+'G2.Pin.halfAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.cocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.transposeSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.cartanDerivation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.jacobiCases' does not depend on any axioms
+'G2.Pin.cyclicSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.cancelFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.rootFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.edgeLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.rootJacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.cartanJacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.commonNormalData' depends on axioms: [propext]
+'G2.Pin.RootGroup.nonnegativeOnFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.sameAComm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.sameCComm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.commonComm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.aFAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.cFAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.iWordMem' depends on axioms: [propext, Quot.sound]
+'G2.Pin.RootGroup.iFAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.iFCommWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.iAF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.iCF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.iZF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.zAF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.zCF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.zFAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.exchangeF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.sameAAngles' does not depend on any axioms
+'G2.Pin.RootGroup.sameCAngles' does not depend on any axioms
+'G2.Pin.RootGroup.commonIAngles' does not depend on any axioms
+'G2.Compat.quaternionInOct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Compat.quadraticOct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Compat.sameWedge' does not depend on any axioms
+'G2.Compat.octWeights' depends on axioms: [propext]
+'G2.Compat.changeOfOrder' depends on axioms: [propext]
+'G2.Pin.pinnedCoefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.vacuumAtIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.cubeFromBrackets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.exactRestrictions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.exactSlice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.rawMixedLinear' depends on axioms: [propext, Quot.sound]
+'G2.Density.commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.trace_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.pf_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.pf_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.gram_permutation' depends on axioms: [propext]
+'G2.Density.tangent_unimodular' depends on axioms: [propext]
+'G2.Density.quotient_determinants' depends on axioms: [propext]
+'G2.Density.torus_inverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.trace_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.tangent_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.self_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.infinitesimal_similitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.transverse' depends on axioms: [propext]
+'G2.Oct.adPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.expInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.derivations' depends on axioms: [propext]
+'G2.Oct.allRootsDerivations' depends on axioms: [propext]
+'G2.Oct.allBrackets' depends on axioms: [propext]
+'G2.Oct.powers' depends on axioms: [propext]
+'G2.Oct.movements' depends on axioms: [propext]
+'G2.Oct.adPowers' depends on axioms: [propext]
+'G2.Oct.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.pinOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.dictionary' depends on axioms: [propext]
+'G2.Pin.fullDeck' depends on axioms: [propext]
+'G2.Pin.allOperators' depends on axioms: [propext]
+'G2.Pin.rootPairing' depends on axioms: [propext]
+'G2.Pin.exteriorE' depends on axioms: [propext]
+'G2.Pin.orientation' depends on axioms: [propext]
+'G2.Pin.centralMatrix' depends on axioms: [propext]
+'G2.Pin.strings' depends on axioms: [propext]
+'G2.Pin.fiveByFive' depends on axioms: [propext]
+'G2.Pin.bilinearCentral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.foldCommuteOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.foldCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.exchangeRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.rowMembership' depends on axioms: [propext]
+'G2.Pin.RootGroup.rowDistinct' depends on axioms: [propext, Quot.sound]
+'G2.Pin.RootGroup.rowPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.fiveExchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ExteriorDet.sum_zero' depends on axioms: [propext, Quot.sound]
+'G2.ExteriorDet.det_lower' depends on axioms: [propext, Quot.sound]
+'G2.ExteriorDet.graph_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ExteriorDet.graph_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ExteriorDet.positions' does not depend on any axioms
+'G2.ExteriorDet.wedge_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ExteriorDet.exterior_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.extendRestrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.restrictExtend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.linCongrSlots' depends on axioms: [propext]
+'G2.Pin.RootGroup.transposeCongrSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.actRestrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.rootFAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.rootFZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.rootFInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.foldFAppend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.foldRestrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.invWordCons' depends on axioms: [propext]
+'G2.Pin.RootGroup.foldInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.inActiveA' depends on axioms: [propext]
+'G2.Pin.RootGroup.inActiveC' depends on axioms: [propext]
+'G2.Pin.RootGroup.inActiveI' depends on axioms: [propext]
+'G2.Pin.RootGroup.inActiveBeta' depends on axioms: [propext]
+'G2.Pin.RootGroup.memZipParts' depends on axioms: [propext, Quot.sound]
+'G2.Pin.RootGroup.rootFPaired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.rootFOffPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.rootFCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.inverseJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.normJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.mixedJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.traceJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.frameConstants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.dmuFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.transverseIdentity' depends on axioms: [propext]
+'G2.Oct.orbitKernel' depends on axioms: [propext]
+'G2.Oct.shortColumns' depends on axioms: [propext]
+'G2.Oct.frameUnimodular' depends on axioms: [propext]
+'G2.Oct.inverseFrameUnimodular' depends on axioms: [propext]
+'G2.Pin.packetStrings' depends on axioms: [propext]
+'G2.Pin.lowerSpin' depends on axioms: [propext]
+'G2.Pin.dualAction' depends on axioms: [propext]
+'G2.Pin.transposePackets' depends on axioms: [propext]
+'G2.Pin.adjointToGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.sameFrequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.skewProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.inverseGraphAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.splitQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.adaptedProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.radicalRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.onFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.nilShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.GraphBridge.graphRoots' does not depend on any axioms
+'G2.Pin.GraphBridge.graphTestRoots' depends on axioms: [propext]
+'G2.Pin.GraphBridge.degreeTwoBasis' depends on axioms: [propext]
+'G2.Pin.GraphBridge.actedRestrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.GraphBridge.evaluatedRaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.GraphBridge.graphOnActualSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.GraphBridge.graphLeading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.GraphBridge.graphEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.GraphCoordinates.graphWordColumns' depends on axioms: [propext]
+'G2.Pin.GraphCoordinates.vacuumAndDegreeTwo' depends on axioms: [propext]
+'G2.Pin.GraphCoordinates.evaluateAppend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.GraphCoordinates.evaluateMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.GraphCoordinates.expandEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.GraphCoordinates.stepEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.GraphCoordinates.wordEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.GraphCoordinates.vacuumProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.GraphCoordinates.graphCharacter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.normalMultiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.foldZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.aFZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.cFZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.iFZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.normalIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.fiveCancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.dotNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.normalInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.fiveCommutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.uniProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.uniInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.mvProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.detH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.ModelAction.samePacket' depends on axioms: [propext]
+'G2.Pin.ModelAction.albertAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.ModelAction.albertUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.ModelAction.albertInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.ModelAction.spinLinearCombination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.ModelAction.simultaneousCompatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.ModelAction.albertWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.conjProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.normProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.normMultiplicative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.T₂T₃' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.pairing' depends on axioms: [propext]
+'G2.Oct.products' depends on axioms: [propext]
+'G2.Oct.frameRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.conjInvolutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.normConj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.normScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.schurLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.schurRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.scaleLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.scaleRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.scaleScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.scaleOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.scaleConj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.chartUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.testsFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.restrictedChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.restrictionY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.restrictionZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.restrictedFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.dividedIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.expAdditiveAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.expUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.expInverseAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.expMulAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.expConjAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.expNormAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.expOneAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.frameMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.frameJac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.tripleAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.fromFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.orbitJac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.jointAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.zeroFrequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.sectionShear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.weightLabels' depends on axioms: [propext]
+'G2.Spin.directPairing' depends on axioms: [propext]
+'G2.Spin.labelSeparation' depends on axioms: [propext, Quot.sound]
+'G2.Spin.insertPerm' does not depend on any axioms
+'G2.Spin.orderPerm' does not depend on any axioms
+'G2.Spin.monPerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.orderedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.hyperDictionary' does not depend on any axioms
+'G2.Pin.orthogonalBrackets' does not depend on any axioms
+'G2.Pin.operatorColumns' depends on axioms: [propext, Quot.sound]
+'G2.Pencil.expand' does not depend on any axioms
+'G2.Pencil.upperEntries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pencil.permRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pencil.degree0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pencil.degree1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pencil.degree2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pencil.degree3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.geomAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.normSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.zeroSum' depends on axioms: [propext, Quot.sound]
+'G2.Pin.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.jacobiOnRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.unitString' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.lattice' does not depend on any axioms
+'G2.Pin.serre' does not depend on any axioms
+'G2.Build.packBack' depends on axioms: [propext, Quot.sound]
+'G2.Build.packMix' depends on axioms: [propext, Quot.sound]
+'G2.Build.linearApp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Build.doubleMinus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Build.readForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Build.uniqueForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Build.formKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Build.formPure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Build.formAlternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Build.scaledTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Build.normalizeAnn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Build.normalizePure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Build.leadingChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pure.pfPencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pure.polynomialTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pure.reducedCH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pure.cubeZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pure.blockCoefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pure.cayley3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pure.blockCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pure.sliceFromMoments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Entry.readTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Entry.linGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Entry.injectiveFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Entry.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Entry.exactGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Entry.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Entry.transposeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Entry.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Entry.graphShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Line.signedPerfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Line.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Line.bottomRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Line.dplusBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Line.intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Line.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Line.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Line.kerLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Line.axisInjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Line.oneDimensional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Line.gradeCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pure.tailZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pure.backwards' depends on axioms: [propext, Quot.sound]
+'G2.Pure.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pure.nilDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pure.nilMinors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pure.nilTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pure.blockIffNil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Rank.cover' depends on axioms: [propext, Quot.sound]
+'G2.Rank.pushLinear' depends on axioms: [propext, Quot.sound]
+'G2.Rank.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Rank.packExt' depends on axioms: [propext]
+'G2.Rank.projects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Rank.pureNormalForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Chart.rowBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Chart.homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Chart.pairedIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Chart.fullCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Chart.restrictions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Chart.finalSlice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Chart.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Switch.changeClifford' depends on axioms: [propext]
+'G2.Switch.paritySwitch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Switch.rowsDplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.unip_symplectic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.translate_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.invM_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.matrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.symmetric_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.side_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.symmetric_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.det_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.det_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.levi_jacobians' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.density_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.levi_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.line_conjugation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.line_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.Q.quaternion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.Q.congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.Q.pinActions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.Q.quadraticEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.Q.signedTable' depends on axioms: [propext]
+'G2.Spin.Q.integralDet' depends on axioms: [propext]
+'G2.Spin.Q.pullback' depends on axioms: [propext]
+'G2.Spin.Q.exactRadical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.Q.graphRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.centralizerShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.lineShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.unipLineCriteria' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.unipCentralizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.lineSquare' depends on axioms: [propext]
+'G2.Density.radicalTranslation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.lineDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.normalizedLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.normalized_unip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.unip_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.repeated_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.repeated_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.mulAssoc2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.mulUnit2' depends on axioms: [propext]
+'G2.Density.repeated_mulLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.repeat_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.mult_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.scalar_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.full_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.full_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.form_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.form_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.form_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.form_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.form_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.act_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.act_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.act_zero' depends on axioms: [propext]
+'G2.Density.Chains.act_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.act_zeroMat' depends on axioms: [propext]
+'G2.Density.Chains.sym_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.sym_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.left_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.shift_columns' depends on axioms: [propext]
+'G2.Density.Chains.columns_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.nonzero_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.normalize_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.chain_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.rational_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.ring_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.dualUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.primitive_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.gram_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.Chains.chain_left_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.graphPairs' depends on axioms: [propext]
+'G2.Pin.frequencyBasis' depends on axioms: [propext]
+'G2.Pin.degreeFiveTest' depends on axioms: [propext]
+'G2.Pin.pinnedSlice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.findRoot' depends on axioms: [propext, Quot.sound]
+'G2.Pin.neighbours' does not depend on any axioms
+'G2.Pin.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.normTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.closedStrings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.normAgainstSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.notSelfOpp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.cartanExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.linAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.linScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.DrootZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.DnextZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.Dcartan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.Dopp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.DoppFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.DoppSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.dividedPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.expandedD₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.expandedD₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.rootAdditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.rootIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.rootInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.rootCubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.evalInsert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.evalCollect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.evalAppend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.evalNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.slotCount' does not depend on any axioms
+'G2.Pin.RootGroup.rootCounts' depends on axioms: [propext]
+'G2.Pin.RootGroup.evalShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.evalExpand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.evalRootOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.wordFunctional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.evalAtom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.evalWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.unitT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.unitU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.productTU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.centralWords' depends on axioms: [propext]
+'G2.Pin.RootGroup.centerCommutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.exchangeDiagonal' depends on axioms: [propext]
+'G2.Pin.RootGroup.activeNorm' depends on axioms: [propext]
+'G2.Pin.RootGroup.activeRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.rootSlot' depends on axioms: [propext, Quot.sound]
+'G2.Pin.RootGroup.cartanSlot' depends on axioms: [propext, Quot.sound]
+'G2.Pin.RootGroup.firstClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.secondClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.literalData' depends on axioms: [propext]
+'G2.Pin.RootGroup.exchangeAtCorrect' depends on axioms: [propext]
+'G2.Pin.RootGroup.offDiagonal' depends on axioms: [propext]
+'G2.Pin.RootGroup.wordNCorrect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.weylLiteral' depends on axioms: [propext]
+'G2.Pin.RootGroup.weylWord' depends on axioms: [propext]
+'G2.Pin.RootGroup.pairedExchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.offPairCommutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.weylIntertwines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.spinRootGroups' depends on axioms: [propext]
+'G2.Pin.RootGroup.spinGroupCompatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.evalAsPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.linAppend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.linMapScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.linCompound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.compoundSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.mixedSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.mixedExpand₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.mixedExpand₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.mixedCommutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.latAddComm' depends on axioms: [propext, Quot.sound]
+'G2.Pin.RootGroup.latAddAssoc' depends on axioms: [propext, Quot.sound]
+'G2.Pin.RootGroup.latCancel' depends on axioms: [propext, Quot.sound]
+'G2.Pin.RootGroup.latNegNeg' depends on axioms: [propext, Quot.sound]
+'G2.Pin.RootGroup.cartanMixedExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.epsNegRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.dPositiveSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.dOrthSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.Dgeneric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.DtwoGeneric' depends on axioms: [propext]
+'G2.Pin.RootGroup.DvanishOther' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.DtwoFirstZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.DfirstTwoZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.firstFirstOpp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.firstFirstOppSym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.firstFirstGeneric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.firstFirstComm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.nonnegativeCommutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Roots.populations' does not depend on any axioms
+'G2.Roots.parityChange' does not depend on any axioms
+'G2.Roots.gradingCounts' does not depend on any axioms
+'G2.Roots.simpleSystem' does not depend on any axioms
+'G2.Roots.simpleExpansions' does not depend on any axioms
+'G2.Roots.weylChain' does not depend on any axioms
+'G2.Roots.reflectionsPermute' does not depend on any axioms
+'G2.Roots.pairTable' does not depend on any axioms
+'G2.Roots.movedRadical' does not depend on any axioms
+'G2.Roots.sumCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Roots.noHigher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Roots.incidence' does not depend on any axioms
+'G2.Roots.abelianSums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Roots.weightSums' does not depend on any axioms
+'G2.Roots.coordinateLines' does not depend on any axioms
+'G2.Roots.bIncidence' does not depend on any axioms
+'G2.Scalar.productExt' depends on axioms: [propext, Quot.sound]
+'G2.Scalar.productMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Scalar.factorNe' depends on axioms: [propext, Quot.sound]
+'G2.Scalar.changeOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Scalar.cancelLeft' does not depend on any axioms
+'G2.Scalar.localRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Scalar.finiteTensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ScalingNormalization.diagonalDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ScalingNormalization.negativeScale16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ScalingNormalization.inverseScale5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ScalingNormalization.chartDet17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ScalingNormalization.partnerInv' depends on axioms: [propext, Quot.sound]
+'G2.ScalingNormalization.signPartner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ScalingNormalization.signSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ScalingNormalization.altSkew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ScalingNormalization.graphCoordinateInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ScalingNormalization.graphSelfAdjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.ScalingNormalization.recoverEntries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.mixedToAlbert' depends on axioms: [propext]
+'G2.Pin.zeroToAlbert' depends on axioms: [propext]
+'G2.Pin.centralToAlbert' depends on axioms: [propext]
+'G2.Pin.endpoints' depends on axioms: [propext]
+'G2.Pin.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.conjugateP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.fractionalP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.commutingP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.kernelCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.regularSlice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.kShear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.skewShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.inverseC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Coord.cJac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.coroot' depends on axioms: [propext]
+'G2.Spin.pairContraction' depends on axioms: [propext]
+'G2.Spin.pairWedge' depends on axioms: [propext]
+'G2.Spin.pairing' depends on axioms: [propext]
+'G2.Spin.orientations' depends on axioms: [propext]
+'G2.Spin.weylString' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.adjusted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.heisCommutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.oddWeightCounts' depends on axioms: [propext]
+'G2.Spin.replacementsCommute' depends on axioms: [propext]
+'G2.Spin.BSigns' depends on axioms: [propext]
+'G2.Spin.oddDuality' depends on axioms: [propext]
+'G2.Spin.dividedPowers' depends on axioms: [propext]
+'G2.Spin.oddAd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.rhoTransition' depends on axioms: [propext]
+'G2.Spin.transposeBlades' depends on axioms: [propext]
+'G2.Spin.oddInvariance' depends on axioms: [propext]
+'G2.Spin.graphKernel' depends on axioms: [propext]
+'G2.Spin.pfJ' does not depend on any axioms
+'G2.Spin.momentMatching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.momentCounts' depends on axioms: [propext]
+'G2.Spin.permEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Spin.fourMoments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.SpinPacket.allSpinColumns' depends on axioms: [propext]
+'G2.Pin.SpinPacket.spinPacketCompatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.preserves_pairing' does not depend on any axioms
+'G2.Oct.preserves_mixed' does not depend on any axioms
+'G2.Oct.preserves_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.frame_on_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.dmu_transport' depends on axioms: [propext]
+'G2.Oct.frame_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.inf_root_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.inf_derivation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.adj_inf' does not depend on any axioms
+'G2.Oct.adj_derivation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.zero_preserved' does not depend on any axioms
+'G2.Oct.zero_reflected' does not depend on any axioms
+'G2.Oct.frame_stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.frame_orbit_in_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.frame_kernel_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.frame_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.frame_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.frame_jet_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Oct.frame_open' does not depend on any axioms
+'G2.Density.dot_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.mm_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.mm_left_unit' depends on axioms: [propext]
+'G2.Density.mm_right_unit' depends on axioms: [propext]
+'G2.Density.mm_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.mm_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.tr6_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.left_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.right_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.untransport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.conj_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.tangent_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.stabilizer_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.trace_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.alternating_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.trace_differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.integral_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.split_section' depends on axioms: [propext]
+'G2.Density.split_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.split_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.transported_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.transported_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.alternating_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.pf_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.newton_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.recover_unit' does not depend on any axioms
+'G2.Density.sym_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.adjoint_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.trace_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.pf_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.perturbed_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.pf_jet_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.positive_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.opposite_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.trace_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.dual_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.perfect_after_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.dual_lattice_index' depends on axioms: [propext]
+'G2.Density.trace_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.trace_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.radical_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.opposite_jacobians' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.flag_density_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.unip_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.unip_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.levi_similitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.levi_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.levi_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.identity_flag' depends on axioms: [propext]
+'G2.Density.flag_origin_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Density.flag_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.firstClosedNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.secondClosedNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.actRestrictNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.paramConst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.rawWeyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.weylActive' depends on axioms: [propext, Quot.sound]
+'G2.Pin.RootGroup.weylFIntertwines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2.Pin.RootGroup.weylFConjugation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit: 0
+Verified theorem records: 717
+ 506  Classical.choice, Quot.sound, propext
+  34  Quot.sound, propext
+  49  none
+ 128  propext
+No dependencies outside propext, Classical.choice, Quot.sound.
+Wrote REPLAY_THEOREM_INDEX.tsv
+exit 0

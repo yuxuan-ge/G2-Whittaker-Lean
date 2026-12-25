@@ -1,0 +1,718 @@
+File	Line	Lean declaration	Transitive axioms
+G2/AbelianWord.lean	7	G2.Pin.RootGroup.foldCommuteWords	Classical.choice, Quot.sound, propext
+G2/AbelianWord.lean	32	G2.Pin.RootGroup.abelianMerge	Classical.choice, Quot.sound, propext
+G2/AbelianWord.lean	62	G2.Pin.RootGroup.aRowWords	propext
+G2/AbelianWord.lean	65	G2.Pin.RootGroup.cRowWords	propext
+G2/AbelianWord.lean	69	G2.Pin.RootGroup.aRowMem	Quot.sound, propext
+G2/AbelianWord.lean	72	G2.Pin.RootGroup.cRowMem	Quot.sound, propext
+G2/AbelianWord.lean	75	G2.Pin.RootGroup.azMem	Quot.sound, propext
+G2/AbelianWord.lean	79	G2.Pin.RootGroup.czMem	Quot.sound, propext
+G2/Albert.lean	38	G2.Albert.primitiveDeck	propext
+G2/Albert.lean	49	G2.Albert.thetaStrings	propext
+G2/Albert.lean	74	G2.Albert.shortStrings	propext
+G2/Albert.lean	108	G2.Albert.offBlock	propext
+G2/Albert.lean	117	G2.Albert.diagonalU3	propext
+G2/Albert.lean	135	G2.Albert.lowerStrings	propext
+G2/Albert.lean	169	G2.Albert.positiveActions	propext
+G2/Albert.lean	193	G2.Albert.negativeActions	propext
+G2/Albert.lean	201	G2.Albert.centralComparison	propext
+G2/Albert.lean	214	G2.Albert.rowDilations	propext
+G2/Albert.lean	226	G2.Albert.generateInside	propext
+G2/Albert.lean	250	G2.Albert.mixedLinear	Quot.sound, propext
+G2/AlbertCoordinates.lean	19	G2.Pin.AlbertCoordinates.wordLiteral	propext
+G2/AlbertCoordinates.lean	111	G2.Pin.AlbertCoordinates.literalDecks	propext
+G2/AlbertCoordinates.lean	113	G2.Pin.AlbertCoordinates.sourceDeckCorrect	propext
+G2/AlbertCoordinates.lean	120	G2.Pin.AlbertCoordinates.targetDeckCorrect	propext
+G2/AlbertCoordinates.lean	129	G2.Pin.AlbertCoordinates.wordSignedPermutation	none
+G2/AlbertCoordinates.lean	132	G2.Pin.AlbertCoordinates.imageDegrees	none
+G2/AlbertCoordinates.lean	138	G2.Pin.AlbertCoordinates.actualPivot	propext
+G2/AlbertCoordinates.lean	140	G2.Pin.AlbertCoordinates.incidentImage	none
+G2/AlbertCoordinates.lean	145	G2.Pin.AlbertCoordinates.determinant27	none
+G2/AlbertCoordinates.lean	148	G2.Pin.AlbertCoordinates.determinant17	none
+G2/AlbertCoordinates.lean	161	G2.Pin.AlbertCoordinates.traceDeck	propext
+G2/AlbertCoordinates.lean	176	G2.Pin.AlbertCoordinates.traceSourceCheck	propext
+G2/AlbertCoordinates.lean	178	G2.Pin.AlbertCoordinates.traceWordCheck	none
+G2/AlbertCoordinates.lean	180	G2.Pin.AlbertCoordinates.traceCoordinateDet	none
+G2/AlbertCoordinates.lean	188	G2.Pin.AlbertCoordinates.encodeValue	Classical.choice, Quot.sound, propext
+G2/AlbertCoordinates.lean	193	G2.Pin.AlbertCoordinates.checkedRowValue	Classical.choice, Quot.sound, propext
+G2/AlbertCoordinates.lean	201	G2.Pin.AlbertCoordinates.rawWeylValue	Classical.choice, Quot.sound, propext
+G2/AlbertCoordinates.lean	205	G2.Pin.AlbertCoordinates.traceWeylValue	Classical.choice, Quot.sound, propext
+G2/AlbertLevi.lean	21	G2.AlbertLevi.differential	Classical.choice, Quot.sound, propext
+G2/AlbertLevi.lean	35	G2.AlbertLevi.shortDiagonal	Classical.choice, Quot.sound, propext
+G2/AlbertLevi.lean	45	G2.AlbertLevi.thetaCentralizer	Classical.choice, Quot.sound, propext
+G2/AlbertOrth.lean	38	G2.Hyper.pairedUnits	none
+G2/AlbertOrth.lean	46	G2.Hyper.oppositeCoroot	none
+G2/AlbertOrth.lean	59	G2.Hyper.generators	propext
+G2/AlbertOrth.lean	68	G2.Hyper.antiCommutators	propext
+G2/AlbertOrth.lean	76	G2.Hyper.covariance	Classical.choice, Quot.sound, propext
+G2/AlbertOrth.lean	81	G2.Hyper.bracketDerivation	Classical.choice, Quot.sound, propext
+G2/AlbertPackets.lean	39	G2.Pin.AlbertPackets.packetSizes	propext
+G2/AlbertPackets.lean	41	G2.Pin.AlbertPackets.allColumns	propext
+G2/AlbertPackets.lean	44	G2.Pin.AlbertPackets.diagonalColumns	propext
+G2/AlbertPackets.lean	46	G2.Pin.AlbertPackets.packetRoots	propext
+G2/AlbertPackets.lean	66	G2.Pin.AlbertPackets.encodeEval	Classical.choice, Quot.sound, propext
+G2/AlbertPackets.lean	73	G2.Pin.AlbertPackets.valueAdd	Classical.choice, Quot.sound, propext
+G2/AlbertPackets.lean	77	G2.Pin.AlbertPackets.valueScale	Classical.choice, Quot.sound, propext
+G2/AlbertPackets.lean	82	G2.Pin.AlbertPackets.castY	Classical.choice, Quot.sound, propext
+G2/AlbertPackets.lean	92	G2.Pin.AlbertPackets.wordFold	Classical.choice, Quot.sound, propext
+G2/AlbertPackets.lean	107	G2.Pin.AlbertPackets.basisCompatibility	Classical.choice, Quot.sound, propext
+G2/AlbertPackets.lean	124	G2.Pin.AlbertPackets.valueExpand	Classical.choice, Quot.sound, propext
+G2/AlbertPackets.lean	133	G2.Pin.AlbertPackets.exponentLinear	Classical.choice, Quot.sound, propext
+G2/AlbertPackets.lean	151	G2.Pin.AlbertPackets.fullEntryCompatibility	Classical.choice, Quot.sound, propext
+G2/AlbertPacketsFull.lean	9	G2.Pin.AlbertPackets.diagEval	Classical.choice, Quot.sound, propext
+G2/AlbertPacketsFull.lean	14	G2.Pin.AlbertPackets.diagCompatibility	Classical.choice, Quot.sound, propext
+G2/AlbertPacketsFull.lean	42	G2.Pin.AlbertPackets.full27Compatibility	Classical.choice, Quot.sound, propext
+G2/AlbertShear.lean	10	G2.Spin.Q.blockAdd	Classical.choice, Quot.sound, propext
+G2/AlbertShear.lean	16	G2.Spin.Q.blockLeft	Classical.choice, Quot.sound, propext
+G2/AlbertShear.lean	23	G2.Spin.Q.blockRight	Classical.choice, Quot.sound, propext
+G2/AlbertShear.lean	32	G2.Spin.Q.shearCornerCompatibility	Classical.choice, Quot.sound, propext
+G2/BlockPf.lean	35	G2.BlockPf.blockPfaffian	Classical.choice, Quot.sound, propext
+G2/Bridge.lean	15	G2.Coord.throughQuotient	Classical.choice, Quot.sound, propext
+G2/Bridge.lean	29	G2.Coord.testWedge	Classical.choice, Quot.sound, propext
+G2/Bridge.lean	37	G2.Coord.firstTest	Classical.choice, Quot.sound, propext
+G2/Bridge.lean	53	G2.Coord.twoTests	Classical.choice, Quot.sound, propext
+G2/Bridge.lean	67	G2.Coord.inverseTranslation	Classical.choice, Quot.sound, propext
+G2/ChartNormalization.lean	35	G2.ChartNormalization.chartMoveY	Classical.choice, Quot.sound, propext
+G2/ChartNormalization.lean	41	G2.ChartNormalization.chartMoveZ	Classical.choice, Quot.sound, propext
+G2/ChartNormalization.lean	47	G2.ChartNormalization.moveYInv	Classical.choice, Quot.sound, propext
+G2/ChartNormalization.lean	54	G2.ChartNormalization.moveZInv	Classical.choice, Quot.sound, propext
+G2/ChartNormalization.lean	61	G2.ChartNormalization.frameToPivot	Classical.choice, Quot.sound, propext
+G2/ChartNormalization.lean	89	G2.ChartNormalization.coordFrom	Quot.sound, propext
+G2/ChartNormalization.lean	94	G2.ChartNormalization.readColumn	Quot.sound, propext
+G2/ChartNormalization.lean	121	G2.ChartNormalization.colZeroA	Quot.sound, propext
+G2/ChartNormalization.lean	123	G2.ChartNormalization.colZeroY	Classical.choice, Quot.sound, propext
+G2/ChartNormalization.lean	125	G2.ChartNormalization.colZeroZ	Classical.choice, Quot.sound, propext
+G2/ChartNormalization.lean	128	G2.ChartNormalization.scZero	propext
+G2/ChartNormalization.lean	130	G2.ChartNormalization.addZero	propext
+G2/ChartNormalization.lean	133	G2.ChartNormalization.cjZero	propext
+G2/ChartNormalization.lean	134	G2.ChartNormalization.mulZero	propext
+G2/ChartNormalization.lean	137	G2.ChartNormalization.Bzero	propext
+G2/ChartNormalization.lean	144	G2.ChartNormalization.noChangeUpperY	Classical.choice, Quot.sound, propext
+G2/ChartNormalization.lean	159	G2.ChartNormalization.noChangeUpperZ	Classical.choice, Quot.sound, propext
+G2/ChartNormalization.lean	176	G2.ChartNormalization.translationDet	Classical.choice, Quot.sound, propext
+G2/ChartNormalization.lean	197	G2.ChartNormalization.torusWeightAccount	none
+G2/Cocycle.lean	31	G2.Pin.signSum	Quot.sound, propext
+G2/Cocycle.lean	34	G2.Pin.signSq	none
+G2/Cocycle.lean	37	G2.Pin.halfAdd	Classical.choice, Quot.sound, propext
+G2/Cocycle.lean	43	G2.Pin.bilinear	Classical.choice, Quot.sound, propext
+G2/Cocycle.lean	52	G2.Pin.cocycle	Classical.choice, Quot.sound, propext
+G2/Cocycle.lean	56	G2.Pin.transposeSign	Classical.choice, Quot.sound, propext
+G2/Cocycle.lean	61	G2.Pin.skew	Classical.choice, Quot.sound, propext
+G2/Cocycle.lean	65	G2.Pin.opposite	Classical.choice, Quot.sound, propext
+G2/Cocycle.lean	73	G2.Pin.cartanDerivation	Classical.choice, Quot.sound, propext
+G2/Cocycle.lean	99	G2.Pin.jacobiCases	none
+G2/Cocycle.lean	102	G2.Pin.cyclicSigns	Classical.choice, Quot.sound, propext
+G2/Cocycle.lean	110	G2.Pin.cancelFactor	Classical.choice, Quot.sound, propext
+G2/Cocycle.lean	120	G2.Pin.rootFormula	Classical.choice, Quot.sound, propext
+G2/Cocycle.lean	131	G2.Pin.edgeLaw	Classical.choice, Quot.sound, propext
+G2/Cocycle.lean	144	G2.Pin.rootJacobi	Classical.choice, Quot.sound, propext
+G2/Cocycle.lean	156	G2.Pin.cartanJacobi	Classical.choice, Quot.sound, propext
+G2/CommonGroup.lean	12	G2.Pin.RootGroup.commonNormalData	propext
+G2/CommonGroup.lean	16	G2.Pin.RootGroup.nonnegativeOnFinite	Classical.choice, Quot.sound, propext
+G2/CommonGroup.lean	30	G2.Pin.RootGroup.sameAComm	Classical.choice, Quot.sound, propext
+G2/CommonGroup.lean	36	G2.Pin.RootGroup.sameCComm	Classical.choice, Quot.sound, propext
+G2/CommonGroup.lean	42	G2.Pin.RootGroup.commonComm	Classical.choice, Quot.sound, propext
+G2/CommonGroup.lean	62	G2.Pin.RootGroup.aFAdd	Classical.choice, Quot.sound, propext
+G2/CommonGroup.lean	68	G2.Pin.RootGroup.cFAdd	Classical.choice, Quot.sound, propext
+G2/CommonGroup.lean	75	G2.Pin.RootGroup.iWordMem	Quot.sound, propext
+G2/CommonGroup.lean	79	G2.Pin.RootGroup.iFAdd	Classical.choice, Quot.sound, propext
+G2/CommonGroup.lean	92	G2.Pin.RootGroup.iFCommWord	Classical.choice, Quot.sound, propext
+G2/CommonGroup.lean	98	G2.Pin.RootGroup.iAF	Classical.choice, Quot.sound, propext
+G2/CommonGroup.lean	102	G2.Pin.RootGroup.iCF	Classical.choice, Quot.sound, propext
+G2/CommonGroup.lean	106	G2.Pin.RootGroup.iZF	Classical.choice, Quot.sound, propext
+G2/CommonGroup.lean	110	G2.Pin.RootGroup.zAF	Classical.choice, Quot.sound, propext
+G2/CommonGroup.lean	113	G2.Pin.RootGroup.zCF	Classical.choice, Quot.sound, propext
+G2/CommonGroup.lean	116	G2.Pin.RootGroup.zFAdd	Classical.choice, Quot.sound, propext
+G2/CommonGroup.lean	119	G2.Pin.RootGroup.exchangeF	Classical.choice, Quot.sound, propext
+G2/CommonRootAngles.lean	7	G2.Pin.RootGroup.sameAAngles	none
+G2/CommonRootAngles.lean	8	G2.Pin.RootGroup.sameCAngles	none
+G2/CommonRootAngles.lean	9	G2.Pin.RootGroup.commonIAngles	none
+G2/Compatibility.lean	16	G2.Compat.quaternionInOct	Classical.choice, Quot.sound, propext
+G2/Compatibility.lean	28	G2.Compat.quadraticOct	Classical.choice, Quot.sound, propext
+G2/Compatibility.lean	35	G2.Compat.sameWedge	none
+G2/Compatibility.lean	39	G2.Compat.octWeights	propext
+G2/Compatibility.lean	62	G2.Compat.changeOfOrder	propext
+G2/Complete.lean	15	G2.Pin.pinnedCoefficients	Classical.choice, Quot.sound, propext
+G2/Complete.lean	28	G2.Pin.vacuumAtIff	Classical.choice, Quot.sound, propext
+G2/Complete.lean	37	G2.Pin.cubeFromBrackets	Classical.choice, Quot.sound, propext
+G2/Complete.lean	48	G2.Pin.exactRestrictions	Classical.choice, Quot.sound, propext
+G2/Complete.lean	55	G2.Pin.exactSlice	Classical.choice, Quot.sound, propext
+G2/Complete.lean	64	G2.Pin.rawMixedLinear	Quot.sound, propext
+G2/Density.lean	100	G2.Density.commutator	Classical.choice, Quot.sound, propext
+G2/Density.lean	107	G2.Density.trace_cancellation	Classical.choice, Quot.sound, propext
+G2/Density.lean	130	G2.Density.pf_unit	Classical.choice, Quot.sound, propext
+G2/Density.lean	136	G2.Density.pf_variation	Classical.choice, Quot.sound, propext
+G2/Density.lean	181	G2.Density.gram_permutation	propext
+G2/Density.lean	183	G2.Density.tangent_unimodular	propext
+G2/Density.lean	197	G2.Density.quotient_determinants	propext
+G2/Density.lean	204	G2.Density.torus_inverses	Classical.choice, Quot.sound, propext
+G2/Density.lean	213	G2.Density.trace_split	Classical.choice, Quot.sound, propext
+G2/Density.lean	219	G2.Density.shear	Classical.choice, Quot.sound, propext
+G2/Density.lean	225	G2.Density.tangent_kernel	Classical.choice, Quot.sound, propext
+G2/Density.lean	242	G2.Density.self_adjoint	Classical.choice, Quot.sound, propext
+G2/Density.lean	252	G2.Density.infinitesimal_similitude	Classical.choice, Quot.sound, propext
+G2/Density.lean	264	G2.Density.transverse	propext
+G2/Deriv.lean	62	G2.Oct.adPolynomial	Classical.choice, Quot.sound, propext
+G2/Deriv.lean	72	G2.Oct.expInverse	Classical.choice, Quot.sound, propext
+G2/Deriv.lean	87	G2.Oct.derivations	propext
+G2/Deriv.lean	90	G2.Oct.allRootsDerivations	propext
+G2/Deriv.lean	96	G2.Oct.allBrackets	propext
+G2/Deriv.lean	102	G2.Oct.powers	propext
+G2/Deriv.lean	106	G2.Oct.movements	propext
+G2/Deriv.lean	113	G2.Oct.adPowers	propext
+G2/Deriv.lean	126	G2.Oct.action	Classical.choice, Quot.sound, propext
+G2/Deriv.lean	140	G2.Oct.pinOne	Classical.choice, Quot.sound, propext
+G2/Dictionary.lean	35	G2.Pin.dictionary	propext
+G2/Dictionary.lean	53	G2.Pin.fullDeck	propext
+G2/Dictionary.lean	70	G2.Pin.allOperators	propext
+G2/Dictionary.lean	72	G2.Pin.rootPairing	propext
+G2/Exchange.lean	18	G2.Pin.exteriorE	propext
+G2/Exchange.lean	26	G2.Pin.orientation	propext
+G2/Exchange.lean	36	G2.Pin.centralMatrix	propext
+G2/Exchange.lean	51	G2.Pin.strings	propext
+G2/Exchange.lean	76	G2.Pin.fiveByFive	propext
+G2/Exchange.lean	78	G2.Pin.bilinearCentral	Classical.choice, Quot.sound, propext
+G2/Exchange.lean	85	G2.Pin.exchange	Classical.choice, Quot.sound, propext
+G2/ExchangeComposite.lean	10	G2.Pin.RootGroup.foldCommuteOne	Classical.choice, Quot.sound, propext
+G2/ExchangeComposite.lean	25	G2.Pin.RootGroup.foldCenter	Classical.choice, Quot.sound, propext
+G2/ExchangeComposite.lean	41	G2.Pin.RootGroup.exchangeRows	Classical.choice, Quot.sound, propext
+G2/ExchangeComposite.lean	90	G2.Pin.RootGroup.rowMembership	propext
+G2/ExchangeComposite.lean	94	G2.Pin.RootGroup.rowDistinct	Quot.sound, propext
+G2/ExchangeComposite.lean	110	G2.Pin.RootGroup.rowPhase	Classical.choice, Quot.sound, propext
+G2/ExchangeComposite.lean	114	G2.Pin.RootGroup.fiveExchange	Classical.choice, Quot.sound, propext
+G2/ExteriorDet.lean	17	G2.ExteriorDet.sum_zero	Quot.sound, propext
+G2/ExteriorDet.lean	38	G2.ExteriorDet.det_lower	Quot.sound, propext
+G2/ExteriorDet.lean	59	G2.ExteriorDet.graph_lower	Classical.choice, Quot.sound, propext
+G2/ExteriorDet.lean	68	G2.ExteriorDet.graph_det	Classical.choice, Quot.sound, propext
+G2/ExteriorDet.lean	74	G2.ExteriorDet.positions	none
+G2/ExteriorDet.lean	88	G2.ExteriorDet.wedge_lower	Classical.choice, Quot.sound, propext
+G2/ExteriorDet.lean	107	G2.ExteriorDet.exterior_det	Classical.choice, Quot.sound, propext
+G2/FiniteRootAction.lean	24	G2.Pin.RootGroup.extendRestrict	Classical.choice, Quot.sound, propext
+G2/FiniteRootAction.lean	26	G2.Pin.RootGroup.restrictExtend	Classical.choice, Quot.sound, propext
+G2/FiniteRootAction.lean	29	G2.Pin.RootGroup.linCongrSlots	propext
+G2/FiniteRootAction.lean	40	G2.Pin.RootGroup.transposeCongrSlots	Classical.choice, Quot.sound, propext
+G2/FiniteRootAction.lean	49	G2.Pin.RootGroup.actRestrict	Classical.choice, Quot.sound, propext
+G2/FiniteRootAction.lean	54	G2.Pin.RootGroup.rootFAdd	Classical.choice, Quot.sound, propext
+G2/FiniteRootAction.lean	62	G2.Pin.RootGroup.rootFZero	Classical.choice, Quot.sound, propext
+G2/FiniteRootAction.lean	67	G2.Pin.RootGroup.rootFInv	Classical.choice, Quot.sound, propext
+G2/FiniteRootAction.lean	78	G2.Pin.RootGroup.foldFAppend	Classical.choice, Quot.sound, propext
+G2/FiniteRootAction.lean	80	G2.Pin.RootGroup.foldRestrict	Classical.choice, Quot.sound, propext
+G2/FiniteRootAction.lean	92	G2.Pin.RootGroup.invWordCons	propext
+G2/FiniteRootAction.lean	94	G2.Pin.RootGroup.foldInverse	Classical.choice, Quot.sound, propext
+G2/FiniteRootAction.lean	106	G2.Pin.RootGroup.inActiveA	propext
+G2/FiniteRootAction.lean	107	G2.Pin.RootGroup.inActiveC	propext
+G2/FiniteRootAction.lean	108	G2.Pin.RootGroup.inActiveI	propext
+G2/FiniteRootAction.lean	109	G2.Pin.RootGroup.inActiveBeta	propext
+G2/FiniteRootAction.lean	111	G2.Pin.RootGroup.memZipParts	Quot.sound, propext
+G2/FiniteRootAction.lean	116	G2.Pin.RootGroup.rootFPaired	Classical.choice, Quot.sound, propext
+G2/FiniteRootAction.lean	126	G2.Pin.RootGroup.rootFOffPair	Classical.choice, Quot.sound, propext
+G2/FiniteRootAction.lean	136	G2.Pin.RootGroup.rootFCenter	Classical.choice, Quot.sound, propext
+G2/Frame.lean	12	G2.Oct.inverseJet	Classical.choice, Quot.sound, propext
+G2/Frame.lean	17	G2.Oct.normJet	Classical.choice, Quot.sound, propext
+G2/Frame.lean	31	G2.Oct.mixedJet	Classical.choice, Quot.sound, propext
+G2/Frame.lean	38	G2.Oct.traceJet	Classical.choice, Quot.sound, propext
+G2/Frame.lean	43	G2.Oct.frameConstants	Classical.choice, Quot.sound, propext
+G2/Frame.lean	53	G2.Oct.dmuFormula	Classical.choice, Quot.sound, propext
+G2/Frame.lean	82	G2.Oct.transverseIdentity	propext
+G2/Frame.lean	86	G2.Oct.orbitKernel	propext
+G2/Frame.lean	89	G2.Oct.shortColumns	propext
+G2/Frame.lean	92	G2.Oct.frameUnimodular	propext
+G2/Frame.lean	99	G2.Oct.inverseFrameUnimodular	propext
+G2/Frequency.lean	16	G2.Pin.packetStrings	propext
+G2/Frequency.lean	32	G2.Pin.lowerSpin	propext
+G2/Frequency.lean	41	G2.Pin.dualAction	propext
+G2/Frequency.lean	51	G2.Pin.transposePackets	propext
+G2/Frequency.lean	66	G2.Pin.adjointToGraph	Classical.choice, Quot.sound, propext
+G2/Frequency.lean	72	G2.Pin.sameFrequency	Classical.choice, Quot.sound, propext
+G2/Graph.lean	20	G2.Coord.projection	Classical.choice, Quot.sound, propext
+G2/Graph.lean	26	G2.Coord.skewProjection	Classical.choice, Quot.sound, propext
+G2/Graph.lean	36	G2.Coord.inverseGraphAction	Classical.choice, Quot.sound, propext
+G2/Graph.lean	54	G2.Coord.splitQuotient	Classical.choice, Quot.sound, propext
+G2/Graph.lean	72	G2.Coord.adaptedProjection	Classical.choice, Quot.sound, propext
+G2/Graph.lean	82	G2.Coord.radicalRows	Classical.choice, Quot.sound, propext
+G2/Graph.lean	104	G2.Coord.onFirst	Classical.choice, Quot.sound, propext
+G2/Graph.lean	113	G2.Coord.nilShape	Classical.choice, Quot.sound, propext
+G2/GraphBridge.lean	12	G2.Pin.GraphBridge.graphRoots	none
+G2/GraphBridge.lean	15	G2.Pin.GraphBridge.graphTestRoots	propext
+G2/GraphBridge.lean	18	G2.Pin.GraphBridge.degreeTwoBasis	propext
+G2/GraphBridge.lean	27	G2.Pin.GraphBridge.actedRestrict	Classical.choice, Quot.sound, propext
+G2/GraphBridge.lean	42	G2.Pin.GraphBridge.evaluatedRaw	Classical.choice, Quot.sound, propext
+G2/GraphBridge.lean	52	G2.Pin.GraphBridge.graphOnActualSlots	Classical.choice, Quot.sound, propext
+G2/GraphBridge.lean	59	G2.Pin.GraphBridge.graphLeading	Classical.choice, Quot.sound, propext
+G2/GraphBridge.lean	66	G2.Pin.GraphBridge.graphEntry	Classical.choice, Quot.sound, propext
+G2/GraphCoordinates.lean	40	G2.Pin.GraphCoordinates.graphWordColumns	propext
+G2/GraphCoordinates.lean	43	G2.Pin.GraphCoordinates.vacuumAndDegreeTwo	propext
+G2/GraphCoordinates.lean	56	G2.Pin.GraphCoordinates.evaluateAppend	Classical.choice, Quot.sound, propext
+G2/GraphCoordinates.lean	66	G2.Pin.GraphCoordinates.evaluateMap	Classical.choice, Quot.sound, propext
+G2/GraphCoordinates.lean	80	G2.Pin.GraphCoordinates.expandEval	Classical.choice, Quot.sound, propext
+G2/GraphCoordinates.lean	92	G2.Pin.GraphCoordinates.stepEval	Classical.choice, Quot.sound, propext
+G2/GraphCoordinates.lean	104	G2.Pin.GraphCoordinates.wordEval	Classical.choice, Quot.sound, propext
+G2/GraphCoordinates.lean	116	G2.Pin.GraphCoordinates.vacuumProjection	Classical.choice, Quot.sound, propext
+G2/GraphCoordinates.lean	139	G2.Pin.GraphCoordinates.graphCharacter	Classical.choice, Quot.sound, propext
+G2/HeisenbergProduct.lean	15	G2.Pin.RootGroup.normalMultiply	Classical.choice, Quot.sound, propext
+G2/HeisenbergProduct.lean	27	G2.Pin.RootGroup.foldZero	Classical.choice, Quot.sound, propext
+G2/HeisenbergProduct.lean	35	G2.Pin.RootGroup.aFZero	Classical.choice, Quot.sound, propext
+G2/HeisenbergProduct.lean	38	G2.Pin.RootGroup.cFZero	Classical.choice, Quot.sound, propext
+G2/HeisenbergProduct.lean	41	G2.Pin.RootGroup.iFZero	Classical.choice, Quot.sound, propext
+G2/HeisenbergProduct.lean	42	G2.Pin.RootGroup.normalIdentity	Classical.choice, Quot.sound, propext
+G2/HeisenbergProduct.lean	46	G2.Pin.RootGroup.fiveCancel	Classical.choice, Quot.sound, propext
+G2/HeisenbergProduct.lean	51	G2.Pin.RootGroup.dotNeg	Classical.choice, Quot.sound, propext
+G2/HeisenbergProduct.lean	57	G2.Pin.RootGroup.normalInverse	Classical.choice, Quot.sound, propext
+G2/HeisenbergProduct.lean	73	G2.Pin.RootGroup.fiveCommutator	Classical.choice, Quot.sound, propext
+G2/Matrix.lean	28	G2.Coord.uniProduct	Classical.choice, Quot.sound, propext
+G2/Matrix.lean	33	G2.Coord.uniInverse	Classical.choice, Quot.sound, propext
+G2/Matrix.lean	39	G2.Coord.mvProduct	Classical.choice, Quot.sound, propext
+G2/Matrix.lean	43	G2.Coord.detH	Classical.choice, Quot.sound, propext
+G2/ModelAction.lean	13	G2.Pin.ModelAction.samePacket	propext
+G2/ModelAction.lean	15	G2.Pin.ModelAction.albertAdd	Classical.choice, Quot.sound, propext
+G2/ModelAction.lean	19	G2.Pin.ModelAction.albertUnit	Classical.choice, Quot.sound, propext
+G2/ModelAction.lean	22	G2.Pin.ModelAction.albertInverse	Classical.choice, Quot.sound, propext
+G2/ModelAction.lean	30	G2.Pin.ModelAction.spinLinearCombination	Classical.choice, Quot.sound, propext
+G2/ModelAction.lean	51	G2.Pin.ModelAction.simultaneousCompatibility	Classical.choice, Quot.sound, propext
+G2/ModelAction.lean	63	G2.Pin.ModelAction.albertWord	Classical.choice, Quot.sound, propext
+G2/Oct.lean	63	G2.Oct.conjProduct	Classical.choice, Quot.sound, propext
+G2/Oct.lean	68	G2.Oct.normProduct	Classical.choice, Quot.sound, propext
+G2/Oct.lean	73	G2.Oct.normMultiplicative	Classical.choice, Quot.sound, propext
+G2/Oct.lean	79	G2.Oct.polarization	Classical.choice, Quot.sound, propext
+G2/Oct.lean	85	G2.Oct.T₂T₃	Classical.choice, Quot.sound, propext
+G2/Oct.lean	104	G2.Oct.pairing	propext
+G2/Oct.lean	114	G2.Oct.products	propext
+G2/Oct.lean	128	G2.Oct.frameRank	Classical.choice, Quot.sound, propext
+G2/Oct.lean	133	G2.Oct.conjInvolutive	Classical.choice, Quot.sound, propext
+G2/Oct.lean	139	G2.Oct.normConj	Classical.choice, Quot.sound, propext
+G2/Oct.lean	144	G2.Oct.normScale	Classical.choice, Quot.sound, propext
+G2/Oct.lean	149	G2.Oct.schurLeft	Classical.choice, Quot.sound, propext
+G2/Oct.lean	155	G2.Oct.schurRight	Classical.choice, Quot.sound, propext
+G2/Oct.lean	161	G2.Oct.scaleLeft	Classical.choice, Quot.sound, propext
+G2/Oct.lean	167	G2.Oct.scaleRight	Classical.choice, Quot.sound, propext
+G2/Oct.lean	173	G2.Oct.scaleScale	Classical.choice, Quot.sound, propext
+G2/Oct.lean	178	G2.Oct.scaleOne	Classical.choice, Quot.sound, propext
+G2/Oct.lean	184	G2.Oct.scaleConj	Classical.choice, Quot.sound, propext
+G2/Oct.lean	191	G2.Oct.chartUnit	Classical.choice, Quot.sound, propext
+G2/Oct.lean	207	G2.Oct.chart	Classical.choice, Quot.sound, propext
+G2/Oct.lean	219	G2.Oct.testsFormula	Classical.choice, Quot.sound, propext
+G2/Oct.lean	225	G2.Oct.restrictedChart	Classical.choice, Quot.sound, propext
+G2/Oct.lean	237	G2.Oct.restrictionY	Classical.choice, Quot.sound, propext
+G2/Oct.lean	244	G2.Oct.restrictionZ	Classical.choice, Quot.sound, propext
+G2/Oct.lean	251	G2.Oct.restrictedFiber	Classical.choice, Quot.sound, propext
+G2/OctGroup.lean	11	G2.Oct.dividedIntegral	Classical.choice, Quot.sound, propext
+G2/OctGroup.lean	21	G2.Oct.expAdditiveAll	Classical.choice, Quot.sound, propext
+G2/OctGroup.lean	28	G2.Oct.expUnit	Classical.choice, Quot.sound, propext
+G2/OctGroup.lean	33	G2.Oct.expInverseAll	Classical.choice, Quot.sound, propext
+G2/OctGroup.lean	39	G2.Oct.expMulAll	Classical.choice, Quot.sound, propext
+G2/OctGroup.lean	46	G2.Oct.expConjAll	Classical.choice, Quot.sound, propext
+G2/OctGroup.lean	53	G2.Oct.expNormAll	Classical.choice, Quot.sound, propext
+G2/OctGroup.lean	59	G2.Oct.expOneAll	Classical.choice, Quot.sound, propext
+G2/Orbit.lean	11	G2.Coord.frameMatrix	Classical.choice, Quot.sound, propext
+G2/Orbit.lean	18	G2.Coord.frameJac	Classical.choice, Quot.sound, propext
+G2/Orbit.lean	28	G2.Coord.tripleAction	Classical.choice, Quot.sound, propext
+G2/Orbit.lean	44	G2.Coord.fromFrame	Classical.choice, Quot.sound, propext
+G2/Orbit.lean	53	G2.Coord.orbitJac	Classical.choice, Quot.sound, propext
+G2/Orbit.lean	63	G2.Coord.jointAction	Classical.choice, Quot.sound, propext
+G2/Orbit.lean	71	G2.Coord.transitive	Classical.choice, Quot.sound, propext
+G2/Orbit.lean	81	G2.Coord.stabilizer	Classical.choice, Quot.sound, propext
+G2/Orbit.lean	92	G2.Coord.zeroFrequency	Classical.choice, Quot.sound, propext
+G2/Orbit.lean	102	G2.Coord.sectionShear	Classical.choice, Quot.sound, propext
+G2/Orientation.lean	9	G2.Spin.weightLabels	propext
+G2/Orientation.lean	23	G2.Spin.directPairing	propext
+G2/Orientation.lean	30	G2.Spin.labelSeparation	Quot.sound, propext
+G2/Orientation.lean	33	G2.Spin.insertPerm	none
+G2/Orientation.lean	42	G2.Spin.orderPerm	none
+G2/Orientation.lean	50	G2.Spin.monPerm	Classical.choice, Quot.sound, propext
+G2/Orientation.lean	59	G2.Spin.orderedProduct	Classical.choice, Quot.sound, propext
+G2/Orthogonal.lean	33	G2.Pin.hyperDictionary	none
+G2/Orthogonal.lean	41	G2.Pin.orthogonalBrackets	none
+G2/Orthogonal.lean	51	G2.Pin.operatorColumns	Quot.sound, propext
+G2/Pencil.lean	44	G2.Pencil.expand	none
+G2/Pencil.lean	67	G2.Pencil.upperEntries	Classical.choice, Quot.sound, propext
+G2/Pencil.lean	85	G2.Pencil.permRead	Classical.choice, Quot.sound, propext
+G2/Pencil.lean	89	G2.Pencil.degree0	Classical.choice, Quot.sound, propext
+G2/Pencil.lean	97	G2.Pencil.degree1	Classical.choice, Quot.sound, propext
+G2/Pencil.lean	105	G2.Pencil.degree2	Classical.choice, Quot.sound, propext
+G2/Pencil.lean	113	G2.Pencil.degree3	Classical.choice, Quot.sound, propext
+G2/PinLaws.lean	4	G2.Pin.isometry	Classical.choice, Quot.sound, propext
+G2/PinLaws.lean	7	G2.Pin.geomAdd	Classical.choice, Quot.sound, propext
+G2/PinLaws.lean	12	G2.Pin.positive	Classical.choice, Quot.sound, propext
+G2/PinLaws.lean	40	G2.Pin.normSum	Classical.choice, Quot.sound, propext
+G2/PinLaws.lean	45	G2.Pin.zeroSum	Quot.sound, propext
+G2/PinLaws.lean	52	G2.Pin.edges	Classical.choice, Quot.sound, propext
+G2/PinLaws.lean	77	G2.Pin.jacobiOnRoots	Classical.choice, Quot.sound, propext
+G2/PinLaws.lean	102	G2.Pin.unitString	Classical.choice, Quot.sound, propext
+G2/Pinning.lean	18	G2.Pin.lattice	none
+G2/Pinning.lean	41	G2.Pin.serre	none
+G2/PureConstruction.lean	16	G2.Build.packBack	Quot.sound, propext
+G2/PureConstruction.lean	21	G2.Build.packMix	Quot.sound, propext
+G2/PureConstruction.lean	27	G2.Build.linearApp	Classical.choice, Quot.sound, propext
+G2/PureConstruction.lean	44	G2.Build.doubleMinus	Classical.choice, Quot.sound, propext
+G2/PureConstruction.lean	49	G2.Build.readForm	Classical.choice, Quot.sound, propext
+G2/PureConstruction.lean	52	G2.Build.uniqueForm	Classical.choice, Quot.sound, propext
+G2/PureConstruction.lean	61	G2.Build.formKernel	Classical.choice, Quot.sound, propext
+G2/PureConstruction.lean	66	G2.Build.formPure	Classical.choice, Quot.sound, propext
+G2/PureConstruction.lean	78	G2.Build.formAlternating	Classical.choice, Quot.sound, propext
+G2/PureConstruction.lean	88	G2.Build.scaledTwo	Classical.choice, Quot.sound, propext
+G2/PureConstruction.lean	103	G2.Build.normalizeAnn	Classical.choice, Quot.sound, propext
+G2/PureConstruction.lean	121	G2.Build.normalizePure	Classical.choice, Quot.sound, propext
+G2/PureConstruction.lean	126	G2.Build.leadingChart	Classical.choice, Quot.sound, propext
+G2/PureCubic.lean	43	G2.Pure.pfPencil	Classical.choice, Quot.sound, propext
+G2/PureCubic.lean	51	G2.Pure.polynomialTest	Classical.choice, Quot.sound, propext
+G2/PureCubic.lean	74	G2.Pure.reducedCH	Classical.choice, Quot.sound, propext
+G2/PureCubic.lean	84	G2.Pure.cubeZero	Classical.choice, Quot.sound, propext
+G2/PureCubic.lean	93	G2.Pure.blockCoefficients	Classical.choice, Quot.sound, propext
+G2/PureCubic.lean	111	G2.Pure.cayley3	Classical.choice, Quot.sound, propext
+G2/PureCubic.lean	117	G2.Pure.blockCube	Classical.choice, Quot.sound, propext
+G2/PureCubic.lean	124	G2.Pure.sliceFromMoments	Classical.choice, Quot.sound, propext
+G2/PureEntry.lean	59	G2.Entry.readTwo	Classical.choice, Quot.sound, propext
+G2/PureEntry.lean	65	G2.Entry.linGraph	Classical.choice, Quot.sound, propext
+G2/PureEntry.lean	86	G2.Entry.injectiveFirst	Classical.choice, Quot.sound, propext
+G2/PureEntry.lean	90	G2.Entry.coefficients	Classical.choice, Quot.sound, propext
+G2/PureEntry.lean	120	G2.Entry.exactGraph	Classical.choice, Quot.sound, propext
+G2/PureEntry.lean	135	G2.Entry.diagonal	Classical.choice, Quot.sound, propext
+G2/PureEntry.lean	153	G2.Entry.transposeTest	Classical.choice, Quot.sound, propext
+G2/PureEntry.lean	168	G2.Entry.blocks	Classical.choice, Quot.sound, propext
+G2/PureEntry.lean	198	G2.Entry.graphShape	Classical.choice, Quot.sound, propext
+G2/PureLine.lean	22	G2.Line.signedPerfect	Classical.choice, Quot.sound, propext
+G2/PureLine.lean	29	G2.Line.mixed	Classical.choice, Quot.sound, propext
+G2/PureLine.lean	41	G2.Line.bottomRead	Classical.choice, Quot.sound, propext
+G2/PureLine.lean	51	G2.Line.dplusBlock	Classical.choice, Quot.sound, propext
+G2/PureLine.lean	63	G2.Line.intersection	Classical.choice, Quot.sound, propext
+G2/PureLine.lean	72	G2.Line.stability	Classical.choice, Quot.sound, propext
+G2/PureLine.lean	105	G2.Line.dimension	Classical.choice, Quot.sound, propext
+G2/PureLine.lean	124	G2.Line.kerLine	Classical.choice, Quot.sound, propext
+G2/PureLine.lean	151	G2.Line.axisInjective	Classical.choice, Quot.sound, propext
+G2/PureLine.lean	167	G2.Line.oneDimensional	Classical.choice, Quot.sound, propext
+G2/PureLine.lean	178	G2.Line.gradeCriterion	Classical.choice, Quot.sound, propext
+G2/PureNil.lean	14	G2.Pure.tailZero	Classical.choice, Quot.sound, propext
+G2/PureNil.lean	30	G2.Pure.backwards	Quot.sound, propext
+G2/PureNil.lean	42	G2.Pure.recurrence	Classical.choice, Quot.sound, propext
+G2/PureNil.lean	47	G2.Pure.nilDet	Classical.choice, Quot.sound, propext
+G2/PureNil.lean	63	G2.Pure.nilMinors	Classical.choice, Quot.sound, propext
+G2/PureNil.lean	84	G2.Pure.nilTrace	Classical.choice, Quot.sound, propext
+G2/PureNil.lean	108	G2.Pure.blockIffNil	Classical.choice, Quot.sound, propext
+G2/PureRank.lean	16	G2.Rank.cover	Quot.sound, propext
+G2/PureRank.lean	30	G2.Rank.pushLinear	Quot.sound, propext
+G2/PureRank.lean	39	G2.Rank.onto	Classical.choice, Quot.sound, propext
+G2/PureRank.lean	99	G2.Rank.packExt	propext
+G2/PureRank.lean	109	G2.Rank.projects	Classical.choice, Quot.sound, propext
+G2/PureRank.lean	131	G2.Rank.pureNormalForm	Classical.choice, Quot.sound, propext
+G2/PureResult.lean	26	G2.Chart.rowBridge	Classical.choice, Quot.sound, propext
+G2/PureResult.lean	40	G2.Chart.homogeneous	Classical.choice, Quot.sound, propext
+G2/PureResult.lean	68	G2.Chart.pairedIff	Classical.choice, Quot.sound, propext
+G2/PureResult.lean	72	G2.Chart.fullCube	Classical.choice, Quot.sound, propext
+G2/PureResult.lean	79	G2.Chart.restrictions	Classical.choice, Quot.sound, propext
+G2/PureResult.lean	95	G2.Chart.finalSlice	Classical.choice, Quot.sound, propext
+G2/PureResult.lean	117	G2.Chart.realize	Classical.choice, Quot.sound, propext
+G2/PureSwitch.lean	17	G2.Switch.changeClifford	propext
+G2/PureSwitch.lean	23	G2.Switch.paritySwitch	Classical.choice, Quot.sound, propext
+G2/PureSwitch.lean	38	G2.Switch.rowsDplus	Classical.choice, Quot.sound, propext
+G2/Quad.lean	19	G2.Density.square	Classical.choice, Quot.sound, propext
+G2/Quad.lean	25	G2.Density.translate	Classical.choice, Quot.sound, propext
+G2/Quad.lean	32	G2.Density.unip_symplectic	Classical.choice, Quot.sound, propext
+G2/Quad.lean	38	G2.Density.translate_onto	Classical.choice, Quot.sound, propext
+G2/Quad.lean	46	G2.Density.invM_works	Classical.choice, Quot.sound, propext
+G2/Quad.lean	70	G2.Density.matrix_det	Classical.choice, Quot.sound, propext
+G2/Quad.lean	81	G2.Density.symmetric_det	Classical.choice, Quot.sound, propext
+G2/Quad.lean	87	G2.Density.side_change	Classical.choice, Quot.sound, propext
+G2/Quad.lean	97	G2.Density.symmetric_action	Classical.choice, Quot.sound, propext
+G2/Quad.lean	105	G2.Density.det_action	Classical.choice, Quot.sound, propext
+G2/Quad.lean	110	G2.Density.det_inv	Classical.choice, Quot.sound, propext
+G2/Quad.lean	116	G2.Density.levi_jacobians	Classical.choice, Quot.sound, propext
+G2/Quad.lean	126	G2.Density.density_balance	Classical.choice, Quot.sound, propext
+G2/Quad.lean	130	G2.Density.levi_action	Classical.choice, Quot.sound, propext
+G2/Quad.lean	141	G2.Density.line_conjugation	Classical.choice, Quot.sound, propext
+G2/Quad.lean	153	G2.Density.line_change	Classical.choice, Quot.sound, propext
+G2/Quaternion.lean	38	G2.Spin.Q.quaternion	Classical.choice, Quot.sound, propext
+G2/Quaternion.lean	48	G2.Spin.Q.congruence	Classical.choice, Quot.sound, propext
+G2/Quaternion.lean	58	G2.Spin.Q.pinActions	Classical.choice, Quot.sound, propext
+G2/Quaternion.lean	68	G2.Spin.Q.quadraticEntry	Classical.choice, Quot.sound, propext
+G2/Quaternion.lean	119	G2.Spin.Q.signedTable	propext
+G2/Quaternion.lean	124	G2.Spin.Q.integralDet	propext
+G2/Quaternion.lean	140	G2.Spin.Q.pullback	propext
+G2/Quaternion.lean	147	G2.Spin.Q.exactRadical	Classical.choice, Quot.sound, propext
+G2/Quaternion.lean	162	G2.Spin.Q.graphRows	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	19	G2.Density.centralizerShape	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	30	G2.Density.lineShape	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	38	G2.Density.unipLineCriteria	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	44	G2.Density.unipCentralizer	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	50	G2.Density.lineSquare	propext
+G2/RegularCentralizer.lean	54	G2.Density.radicalTranslation	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	64	G2.Density.lineDet	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	74	G2.Density.normalizedLine	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	81	G2.Density.normalized_unip	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	87	G2.Density.unip_criterion	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	94	G2.Density.repeated_form	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	100	G2.Density.repeated_commutes	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	106	G2.Density.mulAssoc2	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	111	G2.Density.mulUnit2	propext
+G2/RegularCentralizer.lean	114	G2.Density.repeated_mulLine	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	121	G2.Density.repeat_factor	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	126	G2.Density.mult_form	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	137	G2.Density.scalar_cancel	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	149	G2.Density.full_line	Classical.choice, Quot.sound, propext
+G2/RegularCentralizer.lean	178	G2.Density.full_point	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	35	G2.Density.Chains.form_alt	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	36	G2.Density.Chains.form_skew	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	37	G2.Density.Chains.form_add	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	39	G2.Density.Chains.form_smul	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	41	G2.Density.Chains.form_zero	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	42	G2.Density.Chains.act_add	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	46	G2.Density.Chains.act_smul	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	50	G2.Density.Chains.act_zero	propext
+G2/RegularChains.lean	51	G2.Density.Chains.act_mul	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	55	G2.Density.Chains.act_zeroMat	propext
+G2/RegularChains.lean	56	G2.Density.Chains.sym_adj	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	59	G2.Density.Chains.sym_alt	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	64	G2.Density.Chains.detect	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	80	G2.Density.Chains.left_columns	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	86	G2.Density.Chains.shift_columns	propext
+G2/RegularChains.lean	90	G2.Density.Chains.columns_pairing	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	105	G2.Density.Chains.nonzero_action	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	128	G2.Density.Chains.normalize_pairs	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	155	G2.Density.Chains.chain_certificate	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	205	G2.Density.Chains.rational_chain	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	240	G2.Density.Chains.ring_chain	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	262	G2.Density.Chains.dualUnit	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	275	G2.Density.Chains.primitive_chain	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	289	G2.Density.Chains.gram_inverse	Classical.choice, Quot.sound, propext
+G2/RegularChains.lean	292	G2.Density.Chains.chain_left_inverse	Classical.choice, Quot.sound, propext
+G2/Relative.lean	13	G2.Pin.graphPairs	propext
+G2/Relative.lean	21	G2.Pin.frequencyBasis	propext
+G2/Relative.lean	32	G2.Pin.degreeFiveTest	propext
+G2/Relative.lean	38	G2.Pin.pinnedSlice	Classical.choice, Quot.sound, propext
+G2/RootClosure.lean	13	G2.Pin.findRoot	Quot.sound, propext
+G2/RootClosure.lean	15	G2.Pin.neighbours	none
+G2/RootClosure.lean	25	G2.Pin.descent	Classical.choice, Quot.sound, propext
+G2/RootClosure.lean	131	G2.Pin.normTwo	Classical.choice, Quot.sound, propext
+G2/RootClosure.lean	171	G2.Pin.closedStrings	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	11	G2.Pin.RootGroup.normAgainstSum	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	21	G2.Pin.RootGroup.notSelfOpp	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	27	G2.Pin.RootGroup.cartanExpansion	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	42	G2.Pin.RootGroup.linAdd	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	52	G2.Pin.RootGroup.linScale	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	62	G2.Pin.RootGroup.DrootZero	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	67	G2.Pin.RootGroup.DnextZero	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	73	G2.Pin.RootGroup.Dcartan	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	79	G2.Pin.RootGroup.Dopp	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	84	G2.Pin.RootGroup.DoppFirst	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	96	G2.Pin.RootGroup.DoppSquare	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	105	G2.Pin.RootGroup.dividedPower	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	132	G2.Pin.RootGroup.expandedD₁	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	140	G2.Pin.RootGroup.expandedD₂	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	148	G2.Pin.RootGroup.rootAdditive	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	158	G2.Pin.RootGroup.rootIdentity	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	161	G2.Pin.RootGroup.rootInverse	Classical.choice, Quot.sound, propext
+G2/RootDivided.lean	165	G2.Pin.RootGroup.rootCubic	Classical.choice, Quot.sound, propext
+G2/RootGroup.lean	79	G2.Pin.RootGroup.evalInsert	Classical.choice, Quot.sound, propext
+G2/RootGroup.lean	104	G2.Pin.RootGroup.evalCollect	Classical.choice, Quot.sound, propext
+G2/RootGroup.lean	112	G2.Pin.RootGroup.evalAppend	Classical.choice, Quot.sound, propext
+G2/RootGroup.lean	121	G2.Pin.RootGroup.evalNeg	Classical.choice, Quot.sound, propext
+G2/RootGroup.lean	132	G2.Pin.RootGroup.sound	Classical.choice, Quot.sound, propext
+G2/RootGroup.lean	155	G2.Pin.RootGroup.slotCount	none
+G2/RootGroup.lean	156	G2.Pin.RootGroup.rootCounts	propext
+G2/RootGroupAction.lean	26	G2.Pin.RootGroup.evalShift	Classical.choice, Quot.sound, propext
+G2/RootGroupAction.lean	42	G2.Pin.RootGroup.evalExpand	Classical.choice, Quot.sound, propext
+G2/RootGroupAction.lean	57	G2.Pin.RootGroup.evalRootOp	Classical.choice, Quot.sound, propext
+G2/RootGroupAction.lean	67	G2.Pin.RootGroup.wordFunctional	Classical.choice, Quot.sound, propext
+G2/RootGroupAction.lean	78	G2.Pin.RootGroup.evalAtom	Classical.choice, Quot.sound, propext
+G2/RootGroupAction.lean	83	G2.Pin.RootGroup.evalWord	Classical.choice, Quot.sound, propext
+G2/RootGroupAction.lean	88	G2.Pin.RootGroup.unitT	Classical.choice, Quot.sound, propext
+G2/RootGroupAction.lean	90	G2.Pin.RootGroup.unitU	Classical.choice, Quot.sound, propext
+G2/RootGroupAction.lean	92	G2.Pin.RootGroup.productTU	Classical.choice, Quot.sound, propext
+G2/RootGroupCenter.lean	9	G2.Pin.RootGroup.centralWords	propext
+G2/RootGroupCenter.lean	16	G2.Pin.RootGroup.centerCommutes	Classical.choice, Quot.sound, propext
+G2/RootGroupChecks.lean	8	G2.Pin.RootGroup.exchangeDiagonal	propext
+G2/RootGroupClosure.lean	7	G2.Pin.RootGroup.activeNorm	propext
+G2/RootGroupClosure.lean	11	G2.Pin.RootGroup.activeRoot	Classical.choice, Quot.sound, propext
+G2/RootGroupClosure.lean	14	G2.Pin.RootGroup.rootSlot	Quot.sound, propext
+G2/RootGroupClosure.lean	17	G2.Pin.RootGroup.cartanSlot	Quot.sound, propext
+G2/RootGroupClosure.lean	20	G2.Pin.RootGroup.firstClosed	Classical.choice, Quot.sound, propext
+G2/RootGroupClosure.lean	43	G2.Pin.RootGroup.secondClosed	Classical.choice, Quot.sound, propext
+G2/RootGroupData.lean	183	G2.Pin.RootGroup.literalData	propext
+G2/RootGroupData.lean	188	G2.Pin.RootGroup.exchangeAtCorrect	propext
+G2/RootGroupRelations.lean	13	G2.Pin.RootGroup.offDiagonal	propext
+G2/RootGroupRelations.lean	25	G2.Pin.RootGroup.wordNCorrect	Classical.choice, Quot.sound, propext
+G2/RootGroupRelations.lean	43	G2.Pin.RootGroup.weylLiteral	propext
+G2/RootGroupRelations.lean	46	G2.Pin.RootGroup.weylWord	propext
+G2/RootGroupRelations.lean	57	G2.Pin.RootGroup.pairedExchange	Classical.choice, Quot.sound, propext
+G2/RootGroupRelations.lean	70	G2.Pin.RootGroup.offPairCommutes	Classical.choice, Quot.sound, propext
+G2/RootGroupRelations.lean	83	G2.Pin.RootGroup.weylIntertwines	Classical.choice, Quot.sound, propext
+G2/RootGroupSpin.lean	21	G2.Pin.RootGroup.spinRootGroups	propext
+G2/RootGroupSpin.lean	26	G2.Pin.RootGroup.spinGroupCompatibility	Classical.choice, Quot.sound, propext
+G2/RootMixed.lean	23	G2.Pin.RootGroup.evalAsPoly	Classical.choice, Quot.sound, propext
+G2/RootMixed.lean	34	G2.Pin.RootGroup.linAppend	Classical.choice, Quot.sound, propext
+G2/RootMixed.lean	44	G2.Pin.RootGroup.linMapScale	Classical.choice, Quot.sound, propext
+G2/RootMixed.lean	54	G2.Pin.RootGroup.linCompound	Classical.choice, Quot.sound, propext
+G2/RootMixed.lean	65	G2.Pin.RootGroup.compoundSound	Classical.choice, Quot.sound, propext
+G2/RootMixed.lean	74	G2.Pin.RootGroup.mixedSound	Classical.choice, Quot.sound, propext
+G2/RootMixed.lean	83	G2.Pin.RootGroup.mixedExpand₁	Classical.choice, Quot.sound, propext
+G2/RootMixed.lean	91	G2.Pin.RootGroup.mixedExpand₂	Classical.choice, Quot.sound, propext
+G2/RootMixed.lean	99	G2.Pin.RootGroup.mixedCommutes	Classical.choice, Quot.sound, propext
+G2/RootNonnegative.lean	9	G2.Pin.RootGroup.latAddComm	Quot.sound, propext
+G2/RootNonnegative.lean	14	G2.Pin.RootGroup.latAddAssoc	Quot.sound, propext
+G2/RootNonnegative.lean	19	G2.Pin.RootGroup.latCancel	Quot.sound, propext
+G2/RootNonnegative.lean	24	G2.Pin.RootGroup.latNegNeg	Quot.sound, propext
+G2/RootNonnegative.lean	29	G2.Pin.RootGroup.cartanMixedExpansion	Classical.choice, Quot.sound, propext
+G2/RootNonnegative.lean	36	G2.Pin.RootGroup.epsNegRight	Classical.choice, Quot.sound, propext
+G2/RootNonnegative.lean	45	G2.Pin.RootGroup.dPositiveSign	Classical.choice, Quot.sound, propext
+G2/RootNonnegative.lean	53	G2.Pin.RootGroup.dOrthSign	Classical.choice, Quot.sound, propext
+G2/RootNonnegative.lean	63	G2.Pin.RootGroup.Dgeneric	Classical.choice, Quot.sound, propext
+G2/RootNonnegative.lean	68	G2.Pin.RootGroup.DtwoGeneric	propext
+G2/RootNonnegative.lean	71	G2.Pin.RootGroup.DvanishOther	Classical.choice, Quot.sound, propext
+G2/RootNonnegative.lean	78	G2.Pin.RootGroup.DtwoFirstZero	Classical.choice, Quot.sound, propext
+G2/RootNonnegative.lean	93	G2.Pin.RootGroup.DfirstTwoZero	Classical.choice, Quot.sound, propext
+G2/RootNonnegative.lean	117	G2.Pin.RootGroup.firstFirstOpp	Classical.choice, Quot.sound, propext
+G2/RootNonnegative.lean	126	G2.Pin.RootGroup.firstFirstOppSym	Classical.choice, Quot.sound, propext
+G2/RootNonnegative.lean	154	G2.Pin.RootGroup.firstFirstGeneric	Classical.choice, Quot.sound, propext
+G2/RootNonnegative.lean	182	G2.Pin.RootGroup.firstFirstComm	Classical.choice, Quot.sound, propext
+G2/RootNonnegative.lean	210	G2.Pin.RootGroup.nonnegativeCommutes	Classical.choice, Quot.sound, propext
+G2/Roots.lean	51	G2.Roots.populations	none
+G2/Roots.lean	55	G2.Roots.parityChange	none
+G2/Roots.lean	61	G2.Roots.gradingCounts	none
+G2/Roots.lean	84	G2.Roots.simpleSystem	none
+G2/Roots.lean	90	G2.Roots.simpleExpansions	none
+G2/Roots.lean	102	G2.Roots.weylChain	none
+G2/Roots.lean	107	G2.Roots.reflectionsPermute	none
+G2/Roots.lean	124	G2.Roots.pairTable	none
+G2/Roots.lean	139	G2.Roots.movedRadical	none
+G2/Roots.lean	145	G2.Roots.sumCriterion	Classical.choice, Quot.sound, propext
+G2/Roots.lean	159	G2.Roots.noHigher	Classical.choice, Quot.sound, propext
+G2/Roots.lean	177	G2.Roots.incidence	none
+G2/Roots.lean	184	G2.Roots.abelianSums	Classical.choice, Quot.sound, propext
+G2/Roots.lean	194	G2.Roots.weightSums	none
+G2/Roots.lean	215	G2.Roots.coordinateLines	none
+G2/Roots.lean	229	G2.Roots.bIncidence	none
+G2/Scalar.lean	20	G2.Scalar.productExt	Quot.sound, propext
+G2/Scalar.lean	27	G2.Scalar.productMul	Classical.choice, Quot.sound, propext
+G2/Scalar.lean	35	G2.Scalar.factorNe	Quot.sound, propext
+G2/Scalar.lean	47	G2.Scalar.changeOne	Classical.choice, Quot.sound, propext
+G2/Scalar.lean	68	G2.Scalar.cancelLeft	none
+G2/Scalar.lean	76	G2.Scalar.localRatio	Classical.choice, Quot.sound, propext
+G2/Scalar.lean	99	G2.Scalar.finiteTensor	Classical.choice, Quot.sound, propext
+G2/ScalingNormalization.lean	15	G2.ScalingNormalization.diagonalDet	Classical.choice, Quot.sound, propext
+G2/ScalingNormalization.lean	29	G2.ScalingNormalization.negativeScale16	Classical.choice, Quot.sound, propext
+G2/ScalingNormalization.lean	33	G2.ScalingNormalization.inverseScale5	Classical.choice, Quot.sound, propext
+G2/ScalingNormalization.lean	38	G2.ScalingNormalization.chartDet17	Classical.choice, Quot.sound, propext
+G2/ScalingNormalization.lean	71	G2.ScalingNormalization.partnerInv	Quot.sound, propext
+G2/ScalingNormalization.lean	74	G2.ScalingNormalization.signPartner	Classical.choice, Quot.sound, propext
+G2/ScalingNormalization.lean	78	G2.ScalingNormalization.signSquare	Classical.choice, Quot.sound, propext
+G2/ScalingNormalization.lean	82	G2.ScalingNormalization.altSkew	Classical.choice, Quot.sound, propext
+G2/ScalingNormalization.lean	101	G2.ScalingNormalization.graphCoordinateInverse	Classical.choice, Quot.sound, propext
+G2/ScalingNormalization.lean	108	G2.ScalingNormalization.graphSelfAdjoint	Classical.choice, Quot.sound, propext
+G2/ScalingNormalization.lean	116	G2.ScalingNormalization.recoverEntries	Classical.choice, Quot.sound, propext
+G2/Shared.lean	28	G2.Pin.mixedToAlbert	propext
+G2/Shared.lean	43	G2.Pin.zeroToAlbert	propext
+G2/Shared.lean	49	G2.Pin.centralToAlbert	propext
+G2/Shared.lean	61	G2.Pin.endpoints	propext
+G2/Shared.lean	74	G2.Pin.comparison	Classical.choice, Quot.sound, propext
+G2/Slice.lean	17	G2.Coord.denominator	Classical.choice, Quot.sound, propext
+G2/Slice.lean	25	G2.Coord.conjugateP	Classical.choice, Quot.sound, propext
+G2/Slice.lean	30	G2.Coord.fractionalP	Classical.choice, Quot.sound, propext
+G2/Slice.lean	38	G2.Coord.commutingP	Classical.choice, Quot.sound, propext
+G2/Slice.lean	48	G2.Coord.kernelCriterion	Classical.choice, Quot.sound, propext
+G2/Slice.lean	59	G2.Coord.regularSlice	Classical.choice, Quot.sound, propext
+G2/Slice.lean	72	G2.Coord.kShear	Classical.choice, Quot.sound, propext
+G2/Slice.lean	89	G2.Coord.skewShift	Classical.choice, Quot.sound, propext
+G2/Slice.lean	94	G2.Coord.inverseC	Classical.choice, Quot.sound, propext
+G2/Slice.lean	102	G2.Coord.cJac	Classical.choice, Quot.sound, propext
+G2/Spin.lean	45	G2.Spin.coroot	propext
+G2/Spin.lean	52	G2.Spin.pairContraction	propext
+G2/Spin.lean	58	G2.Spin.pairWedge	propext
+G2/Spin.lean	64	G2.Spin.pairing	propext
+G2/Spin.lean	82	G2.Spin.orientations	propext
+G2/Spin.lean	94	G2.Spin.weylString	Classical.choice, Quot.sound, propext
+G2/Spin.lean	98	G2.Spin.adjusted	Classical.choice, Quot.sound, propext
+G2/Spin.lean	115	G2.Spin.heisCommutator	Classical.choice, Quot.sound, propext
+G2/Spin.lean	136	G2.Spin.oddWeightCounts	propext
+G2/Spin.lean	140	G2.Spin.replacementsCommute	propext
+G2/Spin.lean	147	G2.Spin.BSigns	propext
+G2/Spin.lean	153	G2.Spin.oddDuality	propext
+G2/Spin.lean	203	G2.Spin.dividedPowers	propext
+G2/Spin.lean	219	G2.Spin.oddAd	Classical.choice, Quot.sound, propext
+G2/Spin.lean	228	G2.Spin.rhoTransition	propext
+G2/Spin.lean	238	G2.Spin.transposeBlades	propext
+G2/Spin.lean	246	G2.Spin.oddInvariance	propext
+G2/Spin.lean	261	G2.Spin.graphKernel	propext
+G2/Spin.lean	281	G2.Spin.pfJ	none
+G2/Spin.lean	285	G2.Spin.momentMatching	Classical.choice, Quot.sound, propext
+G2/Spin.lean	288	G2.Spin.momentCounts	propext
+G2/Spin.lean	297	G2.Spin.permEval	Classical.choice, Quot.sound, propext
+G2/Spin.lean	305	G2.Spin.fourMoments	Classical.choice, Quot.sound, propext
+G2/SpinPacketGroup.lean	21	G2.Pin.SpinPacket.allSpinColumns	propext
+G2/SpinPacketGroup.lean	23	G2.Pin.SpinPacket.spinPacketCompatibility	Classical.choice, Quot.sound, propext
+G2/TransportFrame.lean	25	G2.Oct.preserves_pairing	none
+G2/TransportFrame.lean	28	G2.Oct.preserves_mixed	none
+G2/TransportFrame.lean	32	G2.Oct.preserves_norm	Classical.choice, Quot.sound, propext
+G2/TransportFrame.lean	47	G2.Oct.frame_on_orbit	Classical.choice, Quot.sound, propext
+G2/TransportFrame.lean	59	G2.Oct.dmu_transport	propext
+G2/TransportFrame.lean	63	G2.Oct.frame_section	Classical.choice, Quot.sound, propext
+G2/TransportFrame.lean	97	G2.Oct.inf_root_sum	Classical.choice, Quot.sound, propext
+G2/TransportFrame.lean	110	G2.Oct.inf_derivation	Classical.choice, Quot.sound, propext
+G2/TransportFrame.lean	120	G2.Oct.adj_inf	none
+G2/TransportFrame.lean	124	G2.Oct.adj_derivation	Classical.choice, Quot.sound, propext
+G2/TransportFrame.lean	130	G2.Oct.zero_preserved	none
+G2/TransportFrame.lean	134	G2.Oct.zero_reflected	none
+G2/TransportFrame.lean	142	G2.Oct.frame_stabilizer	Classical.choice, Quot.sound, propext
+G2/TransportFrame.lean	156	G2.Oct.frame_orbit_in_kernel	Classical.choice, Quot.sound, propext
+G2/TransportFrame.lean	164	G2.Oct.frame_kernel_lift	Classical.choice, Quot.sound, propext
+G2/TransportFrame.lean	173	G2.Oct.frame_exact	Classical.choice, Quot.sound, propext
+G2/TransportFrame.lean	190	G2.Oct.frame_volume	Classical.choice, Quot.sound, propext
+G2/TransportFrame.lean	198	G2.Oct.frame_jet_transport	Classical.choice, Quot.sound, propext
+G2/TransportFrame.lean	214	G2.Oct.frame_open	none
+G2/TransportNil.lean	18	G2.Density.dot_assoc	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	25	G2.Density.mm_assoc	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	31	G2.Density.mm_left_unit	propext
+G2/TransportNil.lean	36	G2.Density.mm_right_unit	propext
+G2/TransportNil.lean	41	G2.Density.mm_scalar	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	46	G2.Density.mm_trans	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	51	G2.Density.tr6_cyclic	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	55	G2.Density.left_diff	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	60	G2.Density.right_diff	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	65	G2.Density.untransport	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	70	G2.Density.conj_product	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	75	G2.Density.tangent_transport	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	80	G2.Density.stabilizer_transport	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	90	G2.Density.trace_transport	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	96	G2.Density.alternating_transport	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	119	G2.Density.trace_differential	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	123	G2.Density.integral_coefficients	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	134	G2.Density.split_section	propext
+G2/TransportNil.lean	137	G2.Density.split_tangent	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	147	G2.Density.split_orbit	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	162	G2.Density.transported_section	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	167	G2.Density.transported_orbit	Classical.choice, Quot.sound, propext
+G2/TransportNil.lean	184	G2.Density.alternating_volume	Classical.choice, Quot.sound, propext
+G2/TransportPf.lean	18	G2.Density.pf_coefficients	Classical.choice, Quot.sound, propext
+G2/TransportPf.lean	27	G2.Density.newton_three	Classical.choice, Quot.sound, propext
+G2/TransportPf.lean	35	G2.Density.recover_unit	none
+G2/TransportPf.lean	40	G2.Density.sym_shape	Classical.choice, Quot.sound, propext
+G2/TransportPf.lean	49	G2.Density.adjoint_transport	Classical.choice, Quot.sound, propext
+G2/TransportPf.lean	62	G2.Density.trace_recovers	Classical.choice, Quot.sound, propext
+G2/TransportPf.lean	79	G2.Density.pf_transport	Classical.choice, Quot.sound, propext
+G2/TransportPf.lean	100	G2.Density.perturbed_adjoint	Classical.choice, Quot.sound, propext
+G2/TransportPf.lean	106	G2.Density.pf_jet_transport	Classical.choice, Quot.sound, propext
+G2/TransportRadical.lean	20	G2.Density.positive_action	Classical.choice, Quot.sound, propext
+G2/TransportRadical.lean	28	G2.Density.opposite_action	Classical.choice, Quot.sound, propext
+G2/TransportRadical.lean	39	G2.Density.trace_pair	Classical.choice, Quot.sound, propext
+G2/TransportRadical.lean	55	G2.Density.dual_coordinates	Classical.choice, Quot.sound, propext
+G2/TransportRadical.lean	62	G2.Density.perfect_after_two	Classical.choice, Quot.sound, propext
+G2/TransportRadical.lean	69	G2.Density.dual_lattice_index	propext
+G2/TransportRadical.lean	74	G2.Density.trace_cross	Classical.choice, Quot.sound, propext
+G2/TransportRadical.lean	81	G2.Density.trace_corner	Classical.choice, Quot.sound, propext
+G2/TransportRadical.lean	87	G2.Density.radical_duality	Classical.choice, Quot.sound, propext
+G2/TransportRadical.lean	96	G2.Density.opposite_jacobians	Classical.choice, Quot.sound, propext
+G2/TransportRadical.lean	105	G2.Density.flag_density_transport	Classical.choice, Quot.sound, propext
+G2/TransportRadical.lean	129	G2.Density.unip_inverse	Classical.choice, Quot.sound, propext
+G2/TransportRadical.lean	136	G2.Density.unip_base	Classical.choice, Quot.sound, propext
+G2/TransportRadical.lean	147	G2.Density.levi_similitude	Classical.choice, Quot.sound, propext
+G2/TransportRadical.lean	154	G2.Density.levi_inverse	Classical.choice, Quot.sound, propext
+G2/TransportRadical.lean	162	G2.Density.levi_base	Classical.choice, Quot.sound, propext
+G2/TransportRatio.lean	17	G2.Density.identity_flag	propext
+G2/TransportRatio.lean	22	G2.Density.flag_origin_transport	Classical.choice, Quot.sound, propext
+G2/TransportRatio.lean	33	G2.Density.flag_ratio	Classical.choice, Quot.sound, propext
+G2/WeylConjugation.lean	11	G2.Pin.RootGroup.firstClosedNorm	Classical.choice, Quot.sound, propext
+G2/WeylConjugation.lean	35	G2.Pin.RootGroup.secondClosedNorm	Classical.choice, Quot.sound, propext
+G2/WeylConjugation.lean	47	G2.Pin.RootGroup.actRestrictNorm	Classical.choice, Quot.sound, propext
+G2/WeylConjugation.lean	56	G2.Pin.RootGroup.paramConst	Classical.choice, Quot.sound, propext
+G2/WeylConjugation.lean	63	G2.Pin.RootGroup.rawWeyl	Classical.choice, Quot.sound, propext
+G2/WeylConjugation.lean	69	G2.Pin.RootGroup.weylActive	Quot.sound, propext
+G2/WeylConjugation.lean	74	G2.Pin.RootGroup.weylFIntertwines	Classical.choice, Quot.sound, propext
+G2/WeylConjugation.lean	88	G2.Pin.RootGroup.weylFConjugation	Classical.choice, Quot.sound, propext
