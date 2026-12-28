@@ -1,6 +1,6 @@
 # Correspondence with the paper
 
-The references below use the numbering in the 81-page manuscript *Whittaker coefficients of cuspidal representations of G₂*, as revised on 28 December 2026 (Acknowledgments on p. 79). Section, equation and lemma numbers are the printed numbers; backticked labels are the corresponding LaTeX source labels. Unnumbered calculations are located by subsection and description.
+The references below use the numbering in the 83-page submission version *Whittaker coefficients of cuspidal representations of G₂*, as finalized on 28 December 2026 (Acknowledgments on p. 82). Section, equation and lemma numbers are the printed numbers; backticked labels are the corresponding LaTeX source labels. Unnumbered calculations are located by subsection and description. If pagination differs in an arXiv build, the section and statement numbers and source labels take precedence over the page locators.
 
 This is a map of the checked **algebraic inputs** to the proofs, not a claim that every displayed identity, lemma or proposition at the cited locations is formalized. In particular, the analytic assertions in those statements remain outside the scope of these Lean checks.
 
@@ -12,7 +12,7 @@ To inspect a statement, use `#check` with its fully qualified name; to inspect t
 
 ### 1. Split octonions and Albert root coordinates
 
-**Paper:** §9.1.1 (Albert coordinates, p. 45), §9.1.2 (action and quotient differential, p. 46), Appendix A.1 (root derivations, the $Y_i$ table and bracket table, pp. 69–70); Eq. (9.1) (`eq:albert-d`) and the algebraic part of Eq. (A.1) (`eq:pin1`).
+**Paper:** §9.1.1 (Albert coordinates, pp. 46–47), §9.1.2 (action and quotient differential, pp. 47–48), Appendix A.1 (root derivations, the $Y_i$ table and bracket table, p. 71); Eq. (9.1) (`eq:albert-d`) and the algebraic part of Eq. (A.1) (`eq:pin1`).
 
 **Checked algebraic input:** Split octonion multiplication, trace, norm, derivations and the concrete root-coordinate dictionary.
 
@@ -25,7 +25,7 @@ To inspect a statement, use `#check` with its fully qualified name; to inspect t
 
 ### 2. Root system, integral root strings and Chevalley pinning
 
-**Paper:** Appendix A.2 (root-system description, pp. 70–71) and A.3 (simple-root and pinned-coordinate tables, pp. 71–72), especially the divided-power expansion in Eq. (A.5) (`eq:pin5`).
+**Paper:** Appendix A.2 (root-system description, pp. 72–73) and A.3 (simple-root and pinned-coordinate tables, pp. 73–74), especially the divided-power expansion in Eq. (A.5) (`eq:pin5`).
 
 **Checked algebraic input:** Root-system enumeration, integral root strings, signs, brackets, Jacobi and the fixed pinning.
 
@@ -39,7 +39,7 @@ To inspect a statement, use `#check` with its fully qualified name; to inspect t
 
 ### 3. Schur chart and Albert translations
 
-**Paper:** §9.1.1 (unnumbered Schur-complement identity, p. 45); §9.4, proof of Lemma 9.4 (`lem:albert-tests`, p. 50); §10.2, proof of Proposition 10.1 (`ex:phase`, pp. 52–53), paragraph **The Albert constant** (translations by $-T_2,-T_3$ and the unit determinant). See also the elementary Levi translations in Eq. (A.2) (`eq:pin2`).
+**Paper:** §9.1.1 (unnumbered Schur-complement identity, p. 47); §9.4, proof of Lemma 9.4 (`lem:albert-tests`, p. 52); §10.2, proof of Proposition 10.1 (`ex:phase`, p. 54), paragraph **The Albert constant** (translations by $-T_2,-T_3$ and the unit determinant). See also the elementary Levi translations in Eq. (A.2) (`eq:pin2`).
 
 **Checked algebraic input:** Schur chart on the invertible pivot; actual octonion translations preserve the chart, invert with negative parameter, and take the specified frame to the pivot.
 
@@ -49,7 +49,7 @@ To inspect a statement, use `#check` with its fully qualified name; to inspect t
 
 ### 4. Weyl representative and signed coordinate changes
 
-**Paper:** §9.2, paragraph **A Weyl representative** and the complementary-coordinate description (pp. 47–48); §10.2, proof of Proposition 10.1 (`ex:phase`, pp. 52–53), including the algebraic coordinate changes used before Eq. (10.2) (`ex:e3`).
+**Paper:** §9.2, paragraph **A Weyl representative** and the complementary-coordinate description (pp. 48–49); §10.2, proof of Proposition 10.1 (`ex:phase`, pp. 54–55), including the algebraic coordinate changes used before Eq. (10.2) (`ex:e3`).
 
 **Checked algebraic input:** Six-factor Weyl word sends the 27 signed Albert directions to the prescribed target; diagonal and 16 incident directions and remaining ten directions; trace-dual coordinate basis and determinant tests.
 
@@ -58,7 +58,7 @@ To inspect a statement, use `#check` with its fully qualified name; to inspect t
 
 ### 5. The five root exchanges and the common subgroup
 
-**Paper:** §9.2, the five complementary pairs, their eleven-dimensional intersection and commutator Eq. (9.2) (`ex:comm`, p. 48), $[a(u),c(v)]=x_\beta(\sum_{ij\in\mathcal P_4}u_{ij}v_{ij})$; §10.2, proof of Proposition 10.1 (`ex:phase`, pp. 52–54), specifically the algebraic commutators and group words used in the exchange; Appendix A.3 (pinned root vectors and signs, pp. 71–72).
+**Paper:** §9.2, the five complementary pairs, their eleven-dimensional intersection and commutator Eq. (9.2) (`ex:comm`, p. 49), $[a(u),c(v)]=x_\beta(\sum_{ij\in\mathcal P_4}u_{ij}v_{ij})$; §10.2, proof of Proposition 10.1 (`ex:phase`, pp. 54–56), specifically the algebraic commutators and group words used in the exchange; Appendix A.3 (pinned root vectors and signs, pp. 73–74).
 
 **Checked algebraic input:** Five paired roots and eleven common roots; selected pinned operators, complete exchange word and Heisenberg product/inverse/commutator on the 133 valid coordinates.
 
@@ -72,7 +72,7 @@ To inspect a statement, use `#check` with its fully qualified name; to inspect t
 
 ### 6. Weights, scaling determinants and divided-power actions
 
-**Paper:** §9.3.1, Lemma 9.1 (`an:chart`, p. 48), Eqs. (9.4) (`an:four`) and (9.5) (`an:sch`), and the scalar weight calculation in §9.3.2, Lemma 9.3 (`an:stab`, p. 50), with weight sums $6\theta+5\beta$ and $16\theta$ in §9.2; Appendix A.2 (coordinate identification, Eq. (A.3), `eq:pin3`). These are algebraic inputs to the Fourier and measure formulas, not formalizations of the integrals.
+**Paper:** §9.3.1, Lemma 9.1 (`an:chart`, p. 50), Eqs. (9.4) (`an:four`) and (9.5) (`an:sch`), and the scalar weight calculation in §9.3.2, Lemma 9.3 (`an:stab`, pp. 51–52), with weight sums $6\theta+5\beta$ and $16\theta$ in §9.2; Appendix A.2 (coordinate identification, Eq. (A.3), `eq:pin3`). These are algebraic inputs to the Fourier and measure formulas, not formalizations of the integrals.
 
 **Checked algebraic input:** Scalar weights, five-coordinate Fourier scaling determinant and sixteen-coordinate scaling determinant; comparison of the integral divided-power actions in the two coordinate realizations.
 
@@ -85,7 +85,7 @@ To inspect a statement, use `#check` with its fully qualified name; to inspect t
 
 ### 7. Symplectic graph coordinates and the exterior model
 
-**Paper:** §9.3.2, the graph-coordinate description preceding Eq. (9.6) (`an:arone`, p. 50); §10.3.1 (p. 54); Appendix A.3, Eqs. (A.5) (`eq:pin5`) and (A.6) (`eq:pin6`, p. 72).
+**Paper:** §9.3.2, the graph-coordinate description preceding Eq. (9.6) (`an:arone`, p. 51); §10.3.1 (pp. 56–57); Appendix A.3, Eqs. (A.5) (`eq:pin5`) and (A.6) (`eq:pin6`, p. 74).
 
 **Checked algebraic input:** Symplectic graph coordinates (the alternating matrix $J_WX$ and its inverse coordinate identification by $-J_W$); fifteen independent alternating entries; all 32 even exterior graph coefficients agree with the actual opposite-pair root word.
 
@@ -96,7 +96,7 @@ To inspect a statement, use `#check` with its fully qualified name; to inspect t
 
 ### 8. Pfaffian polynomial, character restrictions and the orbit slice
 
-**Paper:** §10.3.1 (graph character restrictions, p. 54) and §10.3.2 (orbit and stabilizer characters, pp. 55–56), in particular the unnumbered Pfaffian identity $\operatorname{pf}(J_W(I-tX))/\operatorname{pf}(J_W)=1$, the condition $X^3=0$, and the slice $P_{12}=P_{23}=1$ with $P_{13}$ free; Appendix A.2, Eq. (A.4) (`eq:pin4`), and A.3, Eqs. (A.5) (`eq:pin5`) and (A.6) (`eq:pin6`).
+**Paper:** §10.3.1 (graph character restrictions, pp. 56–57) and §10.3.2 (orbit and stabilizer characters, p. 57), in particular the unnumbered Pfaffian identity $\operatorname{pf}(J_W(I-tX))/\operatorname{pf}(J_W)=1$, the condition $X^3=0$, and the slice $P_{12}=P_{23}=1$ with $P_{13}$ free; Appendix A.2, Eq. (A.4) (`eq:pin4`), and A.3, Eqs. (A.5) (`eq:pin5`) and (A.6) (`eq:pin6`).
 
 **Checked algebraic input:** Signed polynomial and Pfaffian coefficients, graph tests, nilpotent cubic, explicit root moment restrictions. The algebraic slice calculation is also used in §10.3.2.
 
@@ -108,7 +108,7 @@ To inspect a statement, use `#check` with its fully qualified name; to inspect t
 
 ### 9. Albert orbit and its tangent determinant
 
-**Paper:** §11.1, Lemma 11.1, **The orbit of $A_0$** (`frame:measure`, p. 59), particularly the unnumbered differential identities and the signed-permutation Jacobian calculation in its proof.
+**Paper:** §11.1, Lemma 11.1, **The orbit of $A_0$** (`frame:measure`, pp. 60–61), particularly the unnumbered differential identities and the signed-permutation Jacobian calculation in its proof.
 
 **Checked algebraic input:** Explicit frame, differential, stabilizer calculations and algebraic unit determinant in the regular fiber.
 
@@ -119,7 +119,7 @@ To inspect a statement, use `#check` with its fully qualified name; to inspect t
 
 ### 10. Regular nilpotent chains, centralizer and quotient determinant
 
-**Paper:** §12.1, paragraph **The remaining twisted coinvariants** (pp. 61–62), including the unnumbered normalization $w\mapsto w-qXw+(q^2-q')X^2w$ of the cyclic chains; §12.2, Lemma 12.3 (`nil:density`, pp. 62–63), in particular $dD_{X_0}(Z_0)$, $[L,X_0]$ and the diagonal-block determinant in its proof.
+**Paper:** §12.1, paragraph **The remaining twisted coinvariants** (pp. 63–64), including the unnumbered normalization $w\mapsto w-qXw+(q^2-q')X^2w$ of the cyclic chains; §12.2, Lemma 12.3 (`nil:density`, p. 64), in particular $dD_{X_0}(Z_0)$, $[L,X_0]$ and the diagonal-block determinant in its proof.
 
 **Checked algebraic input:** Pure spinor chart, symplectically self-adjoint operator, nilpotent chain matrix and explicit centralizer; tangent and quotient determinant.
 
@@ -131,7 +131,7 @@ To inspect a statement, use `#check` with its fully qualified name; to inspect t
 
 ### 11. Flag and short-root quotient coordinates
 
-**Paper:** §12.3.1, Lemma 12.4 (`an:qd`, pp. 63–64), item (1), Eq. (12.2) (`eq:rev-QD`), which has determinant powers $|\det A|_k^2$ and $|\det A|_k^3$, and the algebraic change of variables used in item (2), Eq. (12.3) (`eq:rev-QF`). The actual densities and Fourier transform still use the paper's analytic argument.
+**Paper:** §12.3.1, Lemma 12.4 (`an:qd`, pp. 65–66), item (1), Eq. (12.2) (`eq:rev-QD`), which has determinant powers $|\det A|_k^2$ and $|\det A|_k^3$, and the algebraic change of variables used in item (2), Eq. (12.3) (`eq:rev-QF`). The actual densities and Fourier transform still use the paper's analytic argument.
 
 **Checked algebraic input:** Symplectic line and flag coordinate calculations; polynomial, Levi and quotient determinant identities underlying the powers of (det A) in the densities.
 
